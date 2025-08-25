@@ -1,0 +1,944 @@
+﻿user_id,recommended_movies,precision_at_5
+196,"Babe (1995), Back to the Future (1985), Fargo (1996), English Patient, The (1996), Godfather, The (1972)",0.4
+186,"Terminator, The (1984), Return of the Jedi (1983), Star Wars (1977), Empire Strikes Back, The (1980), Terminator 2: Judgment Day (1991)",0.0
+22,"Independence Day (ID4) (1996), Alien (1979), Aliens (1986), Back to the Future (1985), Return of the Jedi (1983)",0.8
+244,"Fargo (1996), Godfather, The (1972), Terminator 2: Judgment Day (1991), When Harry Met Sally... (1989), Shawshank Redemption, The (1994)",0.6
+166,"Conspiracy Theory (1997), G.I. Jane (1997), Scream (1996), Dante's Peak (1997), Full Monty, The (1997)",0.6
+298,"Godfather, The (1972), Sound of Music, The (1965), Mr. Smith Goes to Washington (1939), Dances with Wolves (1990), It's a Wonderful Life (1946)",0.8
+115,"Godfather, The (1972), One Flew Over the Cuckoo's Nest (1975), Amadeus (1984), Trainspotting (1996), Alien (1979)",0.8
+253,"Empire Strikes Back, The (1980), When Harry Met Sally... (1989), Pulp Fiction (1994), Dead Poets Society (1989), Indiana Jones and the Last Crusade (1989)",0.6
+305,"Fargo (1996), Raiders of the Lost Ark (1981), Apocalypse Now (1979), M*A*S*H (1970), Butch Cassidy and the Sundance Kid (1969)",0.6
+6,"Graduate, The (1967), Psycho (1960), Star Wars (1977), Manchurian Candidate, The (1962), Rear Window (1954)",0.6
+62,"Dead Poets Society (1989), Fugitive, The (1993), Unforgiven (1992), One Flew Over the Cuckoo's Nest (1975), Seven (Se7en) (1995)",0.4
+286,"When Harry Met Sally... (1989), Silence of the Lambs, The (1991), Seven (Se7en) (1995), Usual Suspects, The (1995), Unforgiven (1992)",0.4
+200,"E.T. the Extra-Terrestrial (1982), Independence Day (ID4) (1996), Terminator, The (1984), Toy Story (1995), Blues Brothers, The (1980)",0.8
+210,"Pulp Fiction (1994), Young Frankenstein (1974), 2001: A Space Odyssey (1968), Forrest Gump (1994), When Harry Met Sally... (1989)",1.0
+224,"Star Wars (1977), Shawshank Redemption, The (1994), Godfather, The (1972), Independence Day (ID4) (1996), Conspiracy Theory (1997)",0.2
+303,"Princess Bride, The (1987), Star Wars (1977), Jaws (1975), Raiders of the Lost Ark (1981), Seven (Se7en) (1995)",1.0
+122,"Apocalypse Now (1979), 2001: A Space Odyssey (1968), Pulp Fiction (1994), Field of Dreams (1989), Stand by Me (1986)",0.6
+194,"Unforgiven (1992), Apocalypse Now (1979), Graduate, The (1967), Raiders of the Lost Ark (1981), When Harry Met Sally... (1989)",1.0
+291,"Terminator, The (1984), Fargo (1996), Independence Day (ID4) (1996), One Flew Over the Cuckoo's Nest (1975), Back to the Future (1985)",0.6
+234,"Vertigo (1958), Wizard of Oz, The (1939), Raiders of the Lost Ark (1981), Young Frankenstein (1974), 2001: A Space Odyssey (1968)",1.0
+119,"Time to Kill, A (1996), Godfather, The (1972), Toy Story (1995), Usual Suspects, The (1995), Conspiracy Theory (1997)",0.6
+167,"Casablanca (1942), Wizard of Oz, The (1939), Graduate, The (1967), Godfather, The (1972), Terminator, The (1984)",0.0
+299,"Pulp Fiction (1994), Apocalypse Now (1979), Fargo (1996), Big Night (1996), Like Water For Chocolate (Como agua para chocolate) (1992)",0.8
+308,"Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Godfather, The (1972), Casablanca (1942), One Flew Over the Cuckoo's Nest (1975), Princess Bride, The (1987)",0.6
+95,"Terminator, The (1984), Field of Dreams (1989), Right Stuff, The (1983), Mr. Smith Goes to Washington (1939), Birds, The (1963)",0.8
+38,"Raiders of the Lost Ark (1981), Independence Day (ID4) (1996), Star Wars (1977), Princess Bride, The (1987), Terminator 2: Judgment Day (1991)",0.0
+102,"Star Trek: The Wrath of Khan (1982), Terminator 2: Judgment Day (1991), Star Wars (1977), Return of the Jedi (1983), Indiana Jones and the Last Crusade (1989)",0.8
+63,"Air Force One (1997), Fargo (1996), Star Wars (1977), Twelve Monkeys (1995), Toy Story (1995)",0.8
+160,"Amadeus (1984), Babe (1995), Silence of the Lambs, The (1991), Donnie Brasco (1997), Casablanca (1942)",0.4
+50,"Lone Star (1996), Twelve Monkeys (1995), Star Wars (1977), Chasing Amy (1997), Secrets & Lies (1996)",0.2
+301,"Shawshank Redemption, The (1994), Return of the Jedi (1983), Fargo (1996), Jurassic Park (1993), Godfather, The (1972)",1.0
+225,"Citizen Kane (1941), Back to the Future (1985), One Flew Over the Cuckoo's Nest (1975), Raiders of the Lost Ark (1981), Wizard of Oz, The (1939)",0.0
+290,"E.T. the Extra-Terrestrial (1982), Lion King, The (1994), Forrest Gump (1994), Star Trek: First Contact (1996), Empire Strikes Back, The (1980)",1.0
+97,"Star Wars (1977), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Terminator, The (1984), Blade Runner (1982), Brazil (1985)",0.8
+157,"Godfather, The (1972), Twelve Monkeys (1995), Return of the Jedi (1983), Toy Story (1995), Full Monty, The (1997)",0.6
+181,"Time to Kill, A (1996), Twelve Monkeys (1995), Rock, The (1996), Mission: Impossible (1996), Ransom (1996)",0.8
+278,"English Patient, The (1996), Good Will Hunting (1997), Apt Pupil (1998), Wings of the Dove, The (1997), Seven Years in Tibet (1997)",0.6
+276,"Forrest Gump (1994), Empire Strikes Back, The (1980), Usual Suspects, The (1995), Get Shorty (1995), Indiana Jones and the Last Crusade (1989)",1.0
+7,"Alien (1979), Graduate, The (1967), Amadeus (1984), Monty Python and the Holy Grail (1974), Indiana Jones and the Last Crusade (1989)",1.0
+10,"Vertigo (1958), Graduate, The (1967), Apocalypse Now (1979), Godfather, The (1972), Young Frankenstein (1974)",0.8
+284,"English Patient, The (1996), Good Will Hunting (1997), Cop Land (1997), In & Out (1997), Ice Storm, The (1997)",0.8
+201,"Unforgiven (1992), Apocalypse Now (1979), Raiders of the Lost Ark (1981), Monty Python and the Holy Grail (1974), Raising Arizona (1987)",0.8
+287,"Rock, The (1996), Air Force One (1997), Primal Fear (1996), Time to Kill, A (1996), Scream (1996)",0.4
+246,"Terminator, The (1984), Terminator 2: Judgment Day (1991), Jurassic Park (1993), Godfather, The (1972), Apollo 13 (1995)",0.4
+242,"Contact (1997), Air Force One (1997), Evita (1996), Return of the Jedi (1983), Liar Liar (1997)",0.2
+249,"Shawshank Redemption, The (1994), Braveheart (1995), Fugitive, The (1993), Princess Bride, The (1987), Godfather, The (1972)",0.8
+99,"Star Wars (1977), Fargo (1996), Contact (1997), Return of the Jedi (1983), Con Air (1997)",1.0
+178,"Terminator, The (1984), Dead Poets Society (1989), Fargo (1996), Forrest Gump (1994), Terminator 2: Judgment Day (1991)",1.0
+251,"Time to Kill, A (1996), Independence Day (ID4) (1996), Star Wars (1977), Fargo (1996), Toy Story (1995)",1.0
+81,"Rock, The (1996), Independence Day (ID4) (1996), Twelve Monkeys (1995), Mr. Holland's Opus (1995), Mission: Impossible (1996)",0.6
+260,"Air Force One (1997), Titanic (1997), Scream (1996), Murder at 1600 (1997), English Patient, The (1996)",0.8
+25,"Raiders of the Lost Ark (1981), Forrest Gump (1994), When Harry Met Sally... (1989), Amadeus (1984), Empire Strikes Back, The (1980)",0.2
+59,"Monty Python's Life of Brian (1979), Fargo (1996), High Noon (1952), African Queen, The (1951), M*A*S*H (1970)",0.6
+72,"Apocalypse Now (1979), Godfather, The (1972), Chinatown (1974), North by Northwest (1959), One Flew Over the Cuckoo's Nest (1975)",1.0
+87,"Star Trek: The Wrath of Khan (1982), Empire Strikes Back, The (1980), Blade Runner (1982), Apollo 13 (1995), Hunt for Red October, The (1990)",0.6
+42,"Braveheart (1995), Fugitive, The (1993), Apollo 13 (1995), Beauty and the Beast (1991), Forrest Gump (1994)",0.8
+292,"Pulp Fiction (1994), Amadeus (1984), Clockwork Orange, A (1971), One Flew Over the Cuckoo's Nest (1975), Alien (1979)",0.4
+20,"Star Wars (1977), Aladdin (1992), E.T. the Extra-Terrestrial (1982), Apollo 13 (1995), Lion King, The (1994)",0.4
+13,"Get Shorty (1995), Terminator, The (1984), Forrest Gump (1994), Shawshank Redemption, The (1994), Aliens (1986)",1.0
+138,"Pulp Fiction (1994), Silence of the Lambs, The (1991), Amadeus (1984), Shawshank Redemption, The (1994), Monty Python and the Holy Grail (1974)",0.4
+60,"Graduate, The (1967), African Queen, The (1951), Mr. Smith Goes to Washington (1939), Psycho (1960), Blues Brothers, The (1980)",1.0
+57,"Twelve Monkeys (1995), Star Trek: First Contact (1996), Twister (1996), Scream (1996), Ransom (1996)",0.6
+223,"Time to Kill, A (1996), Independence Day (ID4) (1996), Rock, The (1996), Sabrina (1995), Star Trek: First Contact (1996)",0.8
+189,"Vertigo (1958), Casablanca (1942), Star Wars (1977), Boot, Das (1981), When Harry Met Sally... (1989)",0.8
+243,"Star Wars (1977), When Harry Met Sally... (1989), Full Monty, The (1997), English Patient, The (1996), Big Night (1996)",0.4
+92,"Godfather, The (1972), Terminator 2: Judgment Day (1991), Princess Bride, The (1987), Twelve Monkeys (1995), Terminator, The (1984)",0.8
+241,"Titanic (1997), Contact (1997), Devil's Advocate, The (1997), Cop Land (1997), Gattaca (1997)",0.6
+254,"Star Wars (1977), Sound of Music, The (1965), Amadeus (1984), Snow White and the Seven Dwarfs (1937), Star Trek IV: The Voyage Home (1986)",0.8
+293,"One Flew Over the Cuckoo's Nest (1975), Vertigo (1958), Godfather, The (1972), Graduate, The (1967), Braveheart (1995)",0.8
+127,"Liar Liar (1997), Star Trek: First Contact (1996), Starship Troopers (1997), Titanic (1997), Dante's Peak (1997)",0.6
+222,"Ghost (1990), Stand by Me (1986), Usual Suspects, The (1995), Crimson Tide (1995), Monty Python and the Holy Grail (1974)",1.0
+267,"Return of the Jedi (1983), Star Wars (1977), Seven (Se7en) (1995), Terminator 2: Judgment Day (1991), Princess Bride, The (1987)",0.4
+11,"Star Wars (1977), Princess Bride, The (1987), Godfather, The (1972), Fried Green Tomatoes (1991), Terminator, The (1984)",0.4
+8,"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980), Fugitive, The (1993), Star Wars (1977), GoodFellas (1990)",1.0
+162,"Star Wars (1977), Air Force One (1997), Time to Kill, A (1996), Toy Story (1995), Mission: Impossible (1996)",0.4
+279,"Terminator 2: Judgment Day (1991), Toy Story (1995), Monty Python and the Holy Grail (1974), Star Wars (1977), Apollo 13 (1995)",0.8
+145,"Fargo (1996), Godfather, The (1972), Terminator 2: Judgment Day (1991), Independence Day (ID4) (1996), Ransom (1996)",0.6
+28,"Jaws (1975), Fargo (1996), Star Wars (1977), Silence of the Lambs, The (1991), Alien (1979)",0.8
+135,"Cape Fear (1991), Fargo (1996), Professional, The (1994), Terminator, The (1984), In the Line of Fire (1993)",0.2
+32,"Return of the Jedi (1983), Air Force One (1997), Swingers (1996), Full Monty, The (1997), Time to Kill, A (1996)",0.2
+90,"Princess Bride, The (1987), Vertigo (1958), Philadelphia Story, The (1940), Godfather, The (1972), Star Wars (1977)",0.6
+216,"Pulp Fiction (1994), Fugitive, The (1993), Godfather, The (1972), Empire Strikes Back, The (1980), Stand by Me (1986)",0.8
+250,"Fargo (1996), Jurassic Park (1993), Princess Bride, The (1987), Toy Story (1995), Empire Strikes Back, The (1980)",0.4
+271,"Godfather, The (1972), Casablanca (1942), Vertigo (1958), Raiders of the Lost Ark (1981), Braveheart (1995)",0.8
+265,"Ransom (1996), Independence Day (ID4) (1996), Men in Black (1997), Time to Kill, A (1996), Mr. Holland's Opus (1995)",0.8
+198,"Princess Bride, The (1987), Raiders of the Lost Ark (1981), Star Wars (1977), Alien (1979), Braveheart (1995)",0.8
+168,"Mr. Holland's Opus (1995), Twister (1996), Air Force One (1997), Contact (1997), Truth About Cats & Dogs, The (1996)",0.8
+110,"Return of the Jedi (1983), Raiders of the Lost Ark (1981), Fugitive, The (1993), Empire Strikes Back, The (1980), Fargo (1996)",0.2
+58,"Silence of the Lambs, The (1991), Princess Bride, The (1987), Twelve Monkeys (1995), Star Wars (1977), Reservoir Dogs (1992)",1.0
+237,"Fargo (1996), Alien (1979), Star Wars (1977), Casablanca (1942), Sting, The (1973)",0.6
+94,"Princess Bride, The (1987), Star Wars (1977), Blade Runner (1982), Interview with the Vampire (1994), Blues Brothers, The (1980)",1.0
+128,"Star Wars (1977), Dead Poets Society (1989), It's a Wonderful Life (1946), When Harry Met Sally... (1989), Graduate, The (1967)",1.0
+44,"Star Wars (1977), Star Trek: The Wrath of Khan (1982), Aliens (1986), Indiana Jones and the Last Crusade (1989), Raiders of the Lost Ark (1981)",0.8
+264,"When Harry Met Sally... (1989), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Fargo (1996), Alien (1979), Blues Brothers, The (1980)",0.8
+41,"Amadeus (1984), Twelve Monkeys (1995), When Harry Met Sally... (1989), E.T. the Extra-Terrestrial (1982), Alien (1979)",0.4
+82,"Graduate, The (1967), Godfather, The (1972), Casablanca (1942), Citizen Kane (1941), Wizard of Oz, The (1939)",0.6
+262,"Raiders of the Lost Ark (1981), Fargo (1996), Star Wars (1977), Princess Bride, The (1987), Dead Poets Society (1989)",0.4
+174,"Schindler's List (1993), Star Wars (1977), Return of the Jedi (1983), Back to the Future (1985), Princess Bride, The (1987)",0.4
+43,"Schindler's List (1993), When Harry Met Sally... (1989), Toy Story (1995), Princess Bride, The (1987), Terminator, The (1984)",0.8
+84,"Star Trek: First Contact (1996), Liar Liar (1997), Contact (1997), Twister (1996), Toy Story (1995)",0.6
+269,"Butch Cassidy and the Sundance Kid (1969), Unforgiven (1992), Fugitive, The (1993), Terminator, The (1984), Graduate, The (1967)",0.6
+259,"Monty Python and the Holy Grail (1974), Alien (1979), Star Wars (1977), Silence of the Lambs, The (1991), Empire Strikes Back, The (1980)",0.6
+85,"Casablanca (1942), Apocalypse Now (1979), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), North by Northwest (1959), Princess Bride, The (1987)",1.0
+213,"Shawshank Redemption, The (1994), Pulp Fiction (1994), Blade Runner (1982), 2001: A Space Odyssey (1968), Monty Python and the Holy Grail (1974)",0.6
+121,"Star Wars (1977), Twelve Monkeys (1995), Fargo (1996), Rock, The (1996), Tin Cup (1996)",0.4
+49,"Star Wars (1977), Godfather, The (1972), Usual Suspects, The (1995), Princess Bride, The (1987), Terminator, The (1984)",0.4
+155,"Conspiracy Theory (1997), Contact (1997), English Patient, The (1996), Scream (1996), L.A. Confidential (1997)",0.4
+68,"Rock, The (1996), Star Wars (1977), Return of the Jedi (1983), Toy Story (1995), Contact (1997)",0.8
+172,"Pulp Fiction (1994), Casablanca (1942), Graduate, The (1967), Vertigo (1958), Wizard of Oz, The (1939)",0.2
+19,"Scream (1996), Air Force One (1997), English Patient, The (1996), Chasing Amy (1997), Cop Land (1997)",0.2
+268,"Godfather, The (1972), Fargo (1996), Fugitive, The (1993), Shawshank Redemption, The (1994), Forrest Gump (1994)",0.6
+5,"Princess Bride, The (1987), Lion King, The (1994), Star Trek: First Contact (1996), Terminator 2: Judgment Day (1991), Terminator, The (1984)",0.4
+80,"Godfather, The (1972), Raiders of the Lost Ark (1981), Fargo (1996), Wizard of Oz, The (1939), Sting, The (1973)",0.4
+66,"Courage Under Fire (1996), Fargo (1996), Liar Liar (1997), Jerry Maguire (1996), Toy Story (1995)",0.8
+18,"Graduate, The (1967), Raiders of the Lost Ark (1981), Princess Bride, The (1987), Searching for Bobby Fischer (1993), Lawrence of Arabia (1962)",0.4
+26,"Twelve Monkeys (1995), Rock, The (1996), Toy Story (1995), Star Trek: First Contact (1996), Men in Black (1997)",1.0
+130,"Return of the Jedi (1983), Ransom (1996), Apollo 13 (1995), Seven (Se7en) (1995), Beauty and the Beast (1991)",1.0
+256,"True Lies (1994), Usual Suspects, The (1995), Terminator, The (1984), Rock, The (1996), Shawshank Redemption, The (1994)",1.0
+1,"Fargo (1996), Dead Poets Society (1989), Terminator, The (1984), Raiders of the Lost Ark (1981), Usual Suspects, The (1995)",1.0
+56,"Return of the Jedi (1983), Beauty and the Beast (1991), Alien (1979), Apollo 13 (1995), Blues Brothers, The (1980)",1.0
+15,"Mr. Holland's Opus (1995), Star Trek: First Contact (1996), Courage Under Fire (1996), Phenomenon (1996), Sabrina (1995)",1.0
+207,"Monty Python and the Holy Grail (1974), Godfather, The (1972), Indiana Jones and the Last Crusade (1989), Fargo (1996), Apollo 13 (1995)",0.6
+232,"Fargo (1996), Apocalypse Now (1979), Back to the Future (1985), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Schindler's List (1993)",0.8
+52,"Mr. Holland's Opus (1995), Fargo (1996), Return of the Jedi (1983), Star Wars (1977), Twelve Monkeys (1995)",0.6
+161,"One Flew Over the Cuckoo's Nest (1975), Star Wars (1977), Shawshank Redemption, The (1994), Silence of the Lambs, The (1991), Dead Man Walking (1995)",0.2
+148,"Star Wars (1977), Princess Bride, The (1987), Forrest Gump (1994), Empire Strikes Back, The (1980), Star Trek: First Contact (1996)",1.0
+125,"Princess Bride, The (1987), Wizard of Oz, The (1939), Groundhog Day (1993), E.T. the Extra-Terrestrial (1982), Dead Poets Society (1989)",0.4
+83,"Jurassic Park (1993), Empire Strikes Back, The (1980), E.T. the Extra-Terrestrial (1982), Lion King, The (1994), Dave (1993)",0.8
+272,"Shawshank Redemption, The (1994), Godfather, The (1972), Pulp Fiction (1994), GoodFellas (1990), Chinatown (1974)",0.6
+151,"Apocalypse Now (1979), Wizard of Oz, The (1939), Mr. Smith Goes to Washington (1939), Vertigo (1958), Casablanca (1942)",0.6
+54,"Scream (1996), Full Monty, The (1997), Twister (1996), Trainspotting (1996), Time to Kill, A (1996)",0.6
+16,"Pulp Fiction (1994), Alien (1979), Indiana Jones and the Last Crusade (1989), Star Wars (1977), Monty Python and the Holy Grail (1974)",0.6
+91,"Empire Strikes Back, The (1980), Star Wars (1977), Raiders of the Lost Ark (1981), Godfather: Part II, The (1974), Mr. Smith Goes to Washington (1939)",1.0
+294,"Ransom (1996), Primal Fear (1996), Return of the Jedi (1983), Scream (1996), Face/Off (1997)",0.8
+229,"L.A. Confidential (1997), Seven Years in Tibet (1997), Good Will Hunting (1997), Devil's Advocate, The (1997), Wings of the Dove, The (1997)",0.6
+36,"Conspiracy Theory (1997), Scream (1996), Liar Liar (1997), Full Monty, The (1997), L.A. Confidential (1997)",0.4
+70,"E.T. the Extra-Terrestrial (1982), Star Trek: The Wrath of Khan (1982), Raiders of the Lost Ark (1981), Toy Story (1995), Aliens (1986)",1.0
+14,"Pulp Fiction (1994), Apocalypse Now (1979), Fargo (1996), Shawshank Redemption, The (1994), Back to the Future (1985)",0.6
+295,"Star Wars (1977), Beauty and the Beast (1991), Monty Python and the Holy Grail (1974), Silence of the Lambs, The (1991), Forrest Gump (1994)",1.0
+233,"Wizard of Oz, The (1939), Alien (1979), Raiders of the Lost Ark (1981), Indiana Jones and the Last Crusade (1989), Boot, Das (1981)",0.4
+214,"Silence of the Lambs, The (1991), Rear Window (1954), Usual Suspects, The (1995), Fargo (1996), Monty Python and the Holy Grail (1974)",1.0
+192,"Star Wars (1977), Postino, Il (1994), Air Force One (1997), Full Monty, The (1997), Twelve Monkeys (1995)",0.6
+100,"L.A. Confidential (1997), English Patient, The (1996), Devil's Advocate, The (1997), Amistad (1997), Edge, The (1997)",0.6
+307,"Princess Bride, The (1987), Blade Runner (1982), Back to the Future (1985), Aliens (1986), Forrest Gump (1994)",0.6
+297,"Fargo (1996), Empire Strikes Back, The (1980), Apollo 13 (1995), Terminator 2: Judgment Day (1991), Raiders of the Lost Ark (1981)",0.6
+193,"Star Wars (1977), Godfather, The (1972), Terminator, The (1984), Time to Kill, A (1996), Ransom (1996)",0.6
+113,"Air Force One (1997), Game, The (1997), Twelve Monkeys (1995), L.A. Confidential (1997), Full Monty, The (1997)",0.6
+275,"Raiders of the Lost Ark (1981), E.T. the Extra-Terrestrial (1982), Princess Bride, The (1987), Back to the Future (1985), Die Hard (1988)",0.8
+219,"Schindler's List (1993), Raising Arizona (1987), Silence of the Lambs, The (1991), Star Wars (1977), Full Monty, The (1997)",0.2
+218,"Pulp Fiction (1994), Star Wars (1977), Silence of the Lambs, The (1991), Raising Arizona (1987), Jaws (1975)",0.4
+123,"Star Wars (1977), Casablanca (1942), Pulp Fiction (1994), One Flew Over the Cuckoo's Nest (1975), Cool Hand Luke (1967)",0.6
+158,"Star Trek: The Wrath of Khan (1982), Fugitive, The (1993), Fish Called Wanda, A (1988), Batman (1989), Full Metal Jacket (1987)",0.8
+302,"Air Force One (1997), Conspiracy Theory (1997), In & Out (1997), Devil's Own, The (1997), English Patient, The (1996)",0.4
+23,"Star Wars (1977), Blade Runner (1982), Forrest Gump (1994), Amadeus (1984), Fargo (1996)",0.8
+296,"Shawshank Redemption, The (1994), One Flew Over the Cuckoo's Nest (1975), Amadeus (1984), English Patient, The (1996), Fargo (1996)",0.8
+33,"Titanic (1997), Starship Troopers (1997), Devil's Advocate, The (1997), Game, The (1997), Liar Liar (1997)",1.0
+154,"Silence of the Lambs, The (1991), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Apocalypse Now (1979), GoodFellas (1990), Godfather: Part II, The (1974)",0.6
+77,"Princess Bride, The (1987), Star Wars (1977), 2001: A Space Odyssey (1968), Alien (1979), When Harry Met Sally... (1989)",0.6
+270,"Star Wars (1977), Fargo (1996), Psycho (1960), Unforgiven (1992), Shining, The (1980)",0.6
+187,"Forrest Gump (1994), Much Ado About Nothing (1993), Pulp Fiction (1994), Back to the Future (1985), Raising Arizona (1987)",0.4
+170,"Liar Liar (1997), Kiss the Girls (1997), Titanic (1997), G.I. Jane (1997), Edge, The (1997)",0.4
+101,"Rock, The (1996), Mission: Impossible (1996), Mr. Holland's Opus (1995), Michael (1996), Courage Under Fire (1996)",0.8
+184,"Graduate, The (1967), Apocalypse Now (1979), Killing Fields, The (1984), Citizen Kane (1941), Fargo (1996)",0.8
+112,"L.A. Confidential (1997), Contact (1997), G.I. Jane (1997), Tomorrow Never Dies (1997), Boogie Nights (1997)",0.6
+133,"Titanic (1997), L.A. Confidential (1997), Contact (1997), Air Force One (1997), Edge, The (1997)",0.6
+215,"Raiders of the Lost Ark (1981), Blade Runner (1982), Alien (1979), 2001: A Space Odyssey (1968), True Lies (1994)",0.6
+69,"Godfather, The (1972), Pulp Fiction (1994), Time to Kill, A (1996), Donnie Brasco (1997), Silence of the Lambs, The (1991)",0.6
+104,"Twelve Monkeys (1995), Full Monty, The (1997), Fargo (1996), Scream (1996), Contact (1997)",0.8
+240,"Titanic (1997), Full Monty, The (1997), Apt Pupil (1998), Boogie Nights (1997), Good Will Hunting (1997)",0.8
+144,"Godfather, The (1972), Silence of the Lambs, The (1991), Pulp Fiction (1994), Apocalypse Now (1979), Empire Strikes Back, The (1980)",1.0
+191,"Titanic (1997), L.A. Confidential (1997), Good Will Hunting (1997), English Patient, The (1996), Devil's Advocate, The (1997)",1.0
+61,"Titanic (1997), Dante's Peak (1997), G.I. Jane (1997), Seven Years in Tibet (1997), Rainmaker, The (1997)",0.4
+142,"Silence of the Lambs, The (1991), Terminator 2: Judgment Day (1991), Toy Story (1995), Star Wars (1977), Rosencrantz and Guildenstern Are Dead (1990)",0.0
+177,"Blade Runner (1982), One Flew Over the Cuckoo's Nest (1975), Empire Strikes Back, The (1980), Trainspotting (1996), Princess Bride, The (1987)",0.8
+203,"Star Wars (1977), Twelve Monkeys (1995), Air Force One (1997), Time to Kill, A (1996), Sleepers (1996)",0.6
+21,"Scream (1996), Jaws (1975), Fargo (1996), Evil Dead II (1987), Game, The (1997)",0.8
+197,"Return of the Jedi (1983), Alien (1979), Die Hard (1988), Hunt for Red October, The (1990), Godfather, The (1972)",0.8
+134,"Scream (1996), Apt Pupil (1998), English Patient, The (1996), As Good As It Gets (1997), Edge, The (1997)",0.6
+180,"Fargo (1996), Monty Python and the Holy Grail (1974), Back to the Future (1985), Pulp Fiction (1994), Field of Dreams (1989)",0.4
+236,"Godfather, The (1972), Raiders of the Lost Ark (1981), Star Wars (1977), Empire Strikes Back, The (1980), Graduate, The (1967)",0.8
+263,"Star Wars (1977), Dances with Wolves (1990), Indiana Jones and the Last Crusade (1989), Schindler's List (1993), When Harry Met Sally... (1989)",0.8
+109,"Star Wars (1977), Star Trek: First Contact (1996), Apollo 13 (1995), Fugitive, The (1993), Blade Runner (1982)",1.0
+64,"Monty Python and the Holy Grail (1974), Princess Bride, The (1987), Godfather, The (1972), Forrest Gump (1994), Terminator, The (1984)",1.0
+114,"Godfather, The (1972), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Silence of the Lambs, The (1991), Amadeus (1984), Alien (1979)",0.8
+239,"Wizard of Oz, The (1939), Casablanca (1942), Cool Hand Luke (1967), Graduate, The (1967), Boot, Das (1981)",0.4
+117,"Rock, The (1996), Toy Story (1995), Ransom (1996), Back to the Future (1985), Terminator 2: Judgment Day (1991)",0.8
+65,"E.T. the Extra-Terrestrial (1982), Dead Poets Society (1989), Shawshank Redemption, The (1994), Back to the Future (1985), Raiders of the Lost Ark (1981)",0.6
+137,"Rock, The (1996), Contact (1997), Return of the Jedi (1983), Executive Decision (1996), Raiders of the Lost Ark (1981)",0.8
+257,"Trainspotting (1996), Cold Comfort Farm (1995), Leaving Las Vegas (1995), English Patient, The (1996), Dead Man Walking (1995)",0.8
+111,"Good Will Hunting (1997), English Patient, The (1996), Ulee's Gold (1997), Wag the Dog (1997), Chasing Amy (1997)",0.6
+285,"Titanic (1997), L.A. Confidential (1997), Air Force One (1997), Scream (1996), Contact (1997)",0.8
+96,"Pulp Fiction (1994), Godfather, The (1972), Raiders of the Lost Ark (1981), 2001: A Space Odyssey (1968), Empire Strikes Back, The (1980)",0.6
+116,"Good Will Hunting (1997), As Good As It Gets (1997), Devil's Advocate, The (1997), Apt Pupil (1998), Wag the Dog (1997)",0.6
+73,"Shawshank Redemption, The (1994), Godfather, The (1972), One Flew Over the Cuckoo's Nest (1975), 2001: A Space Odyssey (1968), GoodFellas (1990)",0.8
+221,"Seven (Se7en) (1995), Fargo (1996), Silence of the Lambs, The (1991), Fugitive, The (1993), Back to the Future (1985)",0.6
+235,"Casablanca (1942), Princess Bride, The (1987), Pulp Fiction (1994), Graduate, The (1967), Back to the Future (1985)",0.4
+164,"Rock, The (1996), Fargo (1996), Twister (1996), Star Trek: First Contact (1996), Toy Story (1995)",0.8
+281,"Conspiracy Theory (1997), Titanic (1997), Scream (1996), Rainmaker, The (1997), Air Force One (1997)",0.6
+182,"Independence Day (ID4) (1996), Star Wars (1977), Star Trek: First Contact (1996), Twelve Monkeys (1995), Twister (1996)",0.6
+129,"English Patient, The (1996), L.A. Confidential (1997), Full Monty, The (1997), Good Will Hunting (1997), Air Force One (1997)",1.0
+45,"Toy Story (1995), Rock, The (1996), Fargo (1996), Mission: Impossible (1996), Time to Kill, A (1996)",0.6
+131,"Sense and Sensibility (1995), Lone Star (1996), English Patient, The (1996), Leaving Las Vegas (1995), Star Wars (1977)",0.6
+230,"Silence of the Lambs, The (1991), Star Wars (1977), Indiana Jones and the Last Crusade (1989), Back to the Future (1985), Apollo 13 (1995)",1.0
+126,"English Patient, The (1996), Full Monty, The (1997), Apt Pupil (1998), Rainmaker, The (1997), Contact (1997)",0.6
+231,"Men in Black (1997), Twister (1996), Star Trek: First Contact (1996), Time to Kill, A (1996), Mission: Impossible (1996)",0.2
+280,"Star Wars (1977), Beauty and the Beast (1991), Back to the Future (1985), Independence Day (ID4) (1996), Fargo (1996)",0.8
+288,"One Flew Over the Cuckoo's Nest (1975), Schindler's List (1993), Braveheart (1995), Raiders of the Lost Ark (1981), Pulp Fiction (1994)",0.8
+152,"True Lies (1994), Pretty Woman (1990), Schindler's List (1993), Star Wars (1977), Toy Story (1995)",0.2
+217,"Return of the Jedi (1983), Star Wars (1977), Speed (1994), Pulp Fiction (1994), Top Gun (1986)",0.4
+79,"Fargo (1996), Secrets & Lies (1996), Postino, Il (1994), Lone Star (1996), Emma (1996)",0.8
+75,"Twelve Monkeys (1995), Time to Kill, A (1996), Truth About Cats & Dogs, The (1996), Twister (1996), Contact (1997)",0.4
+245,"Independence Day (ID4) (1996), Men in Black (1997), Toy Story (1995), Mission: Impossible (1996), Return of the Jedi (1983)",0.2
+282,"Contact (1997), Full Monty, The (1997), Scream (1996), English Patient, The (1996), Titanic (1997)",0.6
+78,"Air Force One (1997), Toy Story (1995), Fargo (1996), Star Wars (1977), Contact (1997)",0.0
+118,"Godfather, The (1972), Silence of the Lambs, The (1991), Raiders of the Lost Ark (1981), Twelve Monkeys (1995), Carrie (1976)",0.6
+283,"Princess Bride, The (1987), Blues Brothers, The (1980), Raiders of the Lost Ark (1981), Fish Called Wanda, A (1988), Much Ado About Nothing (1993)",0.6
+171,"Full Monty, The (1997), Contact (1997), Apt Pupil (1998), Devil's Advocate, The (1997), Air Force One (1997)",0.6
+107,"L.A. Confidential (1997), Air Force One (1997), Cop Land (1997), Game, The (1997), Good Will Hunting (1997)",0.6
+226,"Silence of the Lambs, The (1991), Star Wars (1977), Schindler's List (1993), Apocalypse Now (1979), Contact (1997)",0.6
+306,"Secrets & Lies (1996), Big Night (1996), Sense and Sensibility (1995), Leaving Las Vegas (1995), Lone Star (1996)",0.4
+173,"Air Force One (1997), Cop Land (1997), In & Out (1997), Devil's Advocate, The (1997), Scream (1996)",0.6
+185,"English Patient, The (1996), Leaving Las Vegas (1995), Full Monty, The (1997), Big Night (1996), Birdcage, The (1996)",0.8
+150,"Fargo (1996), Twelve Monkeys (1995), Donnie Brasco (1997), Scream (1996), Dead Man Walking (1995)",0.4
+274,"Scream (1996), Independence Day (ID4) (1996), Fargo (1996), Contact (1997), Star Trek: First Contact (1996)",0.6
+188,"Godfather, The (1972), Casablanca (1942), Empire Strikes Back, The (1980), When Harry Met Sally... (1989), Braveheart (1995)",0.8
+48,"Casablanca (1942), Empire Strikes Back, The (1980), Chinatown (1974), 2001: A Space Odyssey (1968), Indiana Jones and the Last Crusade (1989)",0.8
+311,"Forrest Gump (1994), Raiders of the Lost Ark (1981), 2001: A Space Odyssey (1968), One Flew Over the Cuckoo's Nest (1975), Groundhog Day (1993)",1.0
+165,"Star Wars (1977), Contact (1997), Princess Bride, The (1987), When Harry Met Sally... (1989), Return of the Jedi (1983)",0.6
+208,"Star Wars (1977), Back to the Future (1985), Butch Cassidy and the Sundance Kid (1969), Four Weddings and a Funeral (1994), Indiana Jones and the Last Crusade (1989)",0.6
+2,"Dead Man Walking (1995), Sense and Sensibility (1995), Fargo (1996), Return of the Jedi (1983), Twelve Monkeys (1995)",0.4
+205,"As Good As It Gets (1997), Contact (1997), English Patient, The (1996), Good Will Hunting (1997), Conspiracy Theory (1997)",0.6
+248,"Pulp Fiction (1994), Raiders of the Lost Ark (1981), Blade Runner (1982), Braveheart (1995), Godfather, The (1972)",0.6
+93,"Independence Day (ID4) (1996), Star Trek: First Contact (1996), Truth About Cats & Dogs, The (1996), Sense and Sensibility (1995), Rock, The (1996)",0.6
+159,"Time to Kill, A (1996), Rock, The (1996), Air Force One (1997), Fargo (1996), Toy Story (1995)",0.2
+146,"English Patient, The (1996), Apostle, The (1997), Boogie Nights (1997), Air Force One (1997), Amistad (1997)",0.6
+29,"Air Force One (1997), L.A. Confidential (1997), Liar Liar (1997), Full Monty, The (1997), Contact (1997)",0.8
+156,"Shawshank Redemption, The (1994), 2001: A Space Odyssey (1968), Lawrence of Arabia (1962), Schindler's List (1993), Patton (1970)",0.6
+37,"Return of the Jedi (1983), Star Wars (1977), Aliens (1986), Indiana Jones and the Last Crusade (1989), Alien (1979)",0.8
+141,"Rock, The (1996), Air Force One (1997), Phenomenon (1996), Eraser (1996), Con Air (1997)",0.8
+195,"Fargo (1996), Princess Bride, The (1987), One Flew Over the Cuckoo's Nest (1975), Godfather, The (1972), Dead Man Walking (1995)",0.4
+108,"Sense and Sensibility (1995), Godfather, The (1972), Contact (1997), Mr. Holland's Opus (1995), Liar Liar (1997)",0.6
+47,"Full Monty, The (1997), Ice Storm, The (1997), Titanic (1997), Air Force One (1997), Seven Years in Tibet (1997)",0.4
+255,"Silence of the Lambs, The (1991), Game, The (1997), Carrie (1976), Psycho (1960), Star Wars (1977)",0.6
+89,"Twelve Monkeys (1995), Scream (1996), Trainspotting (1996), Chasing Amy (1997), Air Force One (1997)",0.6
+140,"Full Monty, The (1997), Liar Liar (1997), Chasing Amy (1997), Air Force One (1997), Conspiracy Theory (1997)",0.4
+190,"Twelve Monkeys (1995), Primal Fear (1996), Birdcage, The (1996), Fargo (1996), Sleepers (1996)",0.8
+24,"Shawshank Redemption, The (1994), Forrest Gump (1994), One Flew Over the Cuckoo's Nest (1975), Leaving Las Vegas (1995), Raising Arizona (1987)",1.0
+17,"Rock, The (1996), Trainspotting (1996), Full Monty, The (1997), Star Wars (1977), People vs. Larry Flynt, The (1996)",0.8
+313,"African Queen, The (1951), Wizard of Oz, The (1939), Casablanca (1942), Star Wars (1977), One Flew Over the Cuckoo's Nest (1975)",1.0
+53,"Men in Black (1997), Independence Day (ID4) (1996), Rock, The (1996), Twister (1996), Liar Liar (1997)",0.6
+124,"Raiders of the Lost Ark (1981), Pulp Fiction (1994), Star Wars (1977), Back to the Future (1985), Apollo 13 (1995)",0.6
+149,"L.A. Confidential (1997), Boogie Nights (1997), Apt Pupil (1998), Ulee's Gold (1997), Apostle, The (1997)",0.6
+176,"Star Wars (1977), Godfather, The (1972), Air Force One (1997), Full Monty, The (1997), Scream (1996)",0.4
+106,"Star Wars (1977), Amadeus (1984), Graduate, The (1967), Dead Man Walking (1995), Godfather, The (1972)",0.4
+312,"Casablanca (1942), Mr. Smith Goes to Washington (1939), Citizen Kane (1941), One Flew Over the Cuckoo's Nest (1975), 2001: A Space Odyssey (1968)",0.8
+175,"Pulp Fiction (1994), Return of the Jedi (1983), Monty Python and the Holy Grail (1974), Indiana Jones and the Last Crusade (1989), Raiders of the Lost Ark (1981)",0.0
+153,"GoodFellas (1990), Indiana Jones and the Last Crusade (1989), Raiders of the Lost Ark (1981), Schindler's List (1993), Silence of the Lambs, The (1991)",0.2
+220,"Full Monty, The (1997), L.A. Confidential (1997), English Patient, The (1996), Ice Storm, The (1997), Cop Land (1997)",0.6
+143,"Air Force One (1997), Contact (1997), Scream (1996), Edge, The (1997), L.A. Confidential (1997)",0.6
+199,"Fargo (1996), Leaving Las Vegas (1995), Kolya (1996), Sense and Sensibility (1995), Lone Star (1996)",0.6
+202,"Return of the Jedi (1983), Terminator, The (1984), Star Wars (1977), One Flew Over the Cuckoo's Nest (1975), E.T. the Extra-Terrestrial (1982)",0.4
+277,"Fargo (1996), Mr. Holland's Opus (1995), Scream (1996), Toy Story (1995), Primal Fear (1996)",0.8
+206,"Contact (1997), Scream (1996), L.A. Confidential (1997), Devil's Advocate, The (1997), English Patient, The (1996)",0.6
+76,"Godfather, The (1972), Silence of the Lambs, The (1991), One Flew Over the Cuckoo's Nest (1975), Schindler's List (1993), Fargo (1996)",0.6
+314,"Empire Strikes Back, The (1980), Terminator 2: Judgment Day (1991), True Lies (1994), Shawshank Redemption, The (1994), While You Were Sleeping (1995)",0.4
+136,"Fargo (1996), Postino, Il (1994), Dead Man Walking (1995), English Patient, The (1996), Secrets & Lies (1996)",0.8
+179,"Air Force One (1997), Boogie Nights (1997), As Good As It Gets (1997), Amistad (1997), English Patient, The (1996)",0.6
+4,"Contact (1997), Air Force One (1997), English Patient, The (1996), Devil's Advocate, The (1997), Alien: Resurrection (1997)",0.4
+304,"Dante's Peak (1997), Scream 2 (1997), Starship Troopers (1997), I Know What You Did Last Summer (1997), Contact (1997)",0.8
+3,"Full Monty, The (1997), Contact (1997), Air Force One (1997), Conspiracy Theory (1997), Titanic (1997)",0.2
+227,"Twelve Monkeys (1995), Postino, Il (1994), Dead Man Walking (1995), Breaking the Waves (1996), L.A. Confidential (1997)",0.8
+252,"Dead Man Walking (1995), Fargo (1996), English Patient, The (1996), Star Wars (1977), Secrets & Lies (1996)",0.6
+212,"Full Monty, The (1997), Dead Poets Society (1989), Killing Fields, The (1984), Forrest Gump (1994), When Harry Met Sally... (1989)",0.4
+310,"Star Wars (1977), Men in Black (1997), Toy Story (1995), Star Trek: First Contact (1996), Fargo (1996)",0.6
+35,"Liar Liar (1997), Scream (1996), Contact (1997), Edge, The (1997), Dante's Peak (1997)",0.0
+147,"Full Monty, The (1997), Contact (1997), Amistad (1997), Air Force One (1997), Devil's Advocate, The (1997)",0.6
+105,"L.A. Confidential (1997), Contact (1997), Good Will Hunting (1997), Chasing Amy (1997), Liar Liar (1997)",0.8
+34,"L.A. Confidential (1997), Conspiracy Theory (1997), Air Force One (1997), Devil's Advocate, The (1997), Full Monty, The (1997)",0.0
+71,"Godfather, The (1972), Apocalypse Now (1979), Fargo (1996), Amadeus (1984), Shawshank Redemption, The (1994)",0.4
+51,"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980), It's a Wonderful Life (1946), Fugitive, The (1993), Monty Python and the Holy Grail (1974)",0.4
+204,"L.A. Confidential (1997), English Patient, The (1996), Contact (1997), Titanic (1997), Air Force One (1997)",0.6
+315,"Usual Suspects, The (1995), Blade Runner (1982), Monty Python and the Holy Grail (1974), Pulp Fiction (1994), Amadeus (1984)",0.6
+31,"Ulee's Gold (1997), Full Monty, The (1997), Fargo (1996), Rear Window (1954), Citizen Kane (1941)",0.2
+316,"Shawshank Redemption, The (1994), Wizard of Oz, The (1939), Casablanca (1942), 2001: A Space Odyssey (1968), Sting, The (1973)",0.6
+103,"Mr. Holland's Opus (1995), Star Wars (1977), Men in Black (1997), Toy Story (1995), Twelve Monkeys (1995)",0.4
+318,"Godfather, The (1972), Star Wars (1977), Back to the Future (1985), Terminator, The (1984), Casablanca (1942)",0.4
+30,"Contact (1997), Full Monty, The (1997), Air Force One (1997), Toy Story (1995), English Patient, The (1996)",0.4
+120,"Jerry Maguire (1996), Time to Kill, A (1996), Twister (1996), Return of the Jedi (1983), Twelve Monkeys (1995)",0.4
+46,"Air Force One (1997), Saint, The (1997), Devil's Own, The (1997), Cop Land (1997), L.A. Confidential (1997)",0.8
+289,"Rock, The (1996), Twister (1996), Air Force One (1997), Courage Under Fire (1996), Mr. Holland's Opus (1995)",0.6
+209,"Postino, Il (1994), Trainspotting (1996), Fargo (1996), Full Monty, The (1997), Lone Star (1996)",0.2
+261,"Scream (1996), Dante's Peak (1997), Fly Away Home (1996), Conspiracy Theory (1997), Devil's Advocate, The (1997)",0.4
+88,"Titanic (1997), Full Monty, The (1997), L.A. Confidential (1997), Boogie Nights (1997), Wings of the Dove, The (1997)",0.6
+9,"Liar Liar (1997), Full Monty, The (1997), Fargo (1996), Face/Off (1997), Toy Story (1995)",0.4
+247,"Return of the Jedi (1983), Fargo (1996), Mr. Holland's Opus (1995), Toy Story (1995), Courage Under Fire (1996)",0.6
+321,"2001: A Space Odyssey (1968), Citizen Kane (1941), High Noon (1952), Butch Cassidy and the Sundance Kid (1969), Taxi Driver (1976)",0.6
+266,"Postino, Il (1994), Secrets & Lies (1996), Full Monty, The (1997), Antonia's Line (1995), Godfather, The (1972)",0.4
+74,"Titanic (1997), L.A. Confidential (1997), Game, The (1997), Full Monty, The (1997), Edge, The (1997)",0.8
+238,"Star Wars (1977), My Best Friend's Wedding (1997), Toy Story (1995), Time to Kill, A (1996), Mr. Holland's Opus (1995)",0.2
+319,"Air Force One (1997), Titanic (1997), Devil's Advocate, The (1997), English Patient, The (1996), Full Monty, The (1997)",0.6
+323,"Happy Gilmore (1996), Fargo (1996), Trainspotting (1996), Chasing Amy (1997), Mr. Holland's Opus (1995)",1.0
+67,"Rock, The (1996), Heat (1995), Fargo (1996), Twister (1996), Mars Attacks! (1996)",0.6
+211,"Forrest Gump (1994), Star Wars (1977), Shawshank Redemption, The (1994), Dead Poets Society (1989), Godfather: Part II, The (1974)",0.4
+98,"Back to the Future (1985), Cool Hand Luke (1967), Star Wars (1977), Fish Called Wanda, A (1988), Young Frankenstein (1974)",0.2
+12,"Return of the Jedi (1983), Schindler's List (1993), Godfather, The (1972), Apollo 13 (1995), Pulp Fiction (1994)",0.6
+40,"English Patient, The (1996), Full Monty, The (1997), Devil's Advocate, The (1997), Chasing Amy (1997), Ice Storm, The (1997)",0.4
+258,"Titanic (1997), Murder at 1600 (1997), Good Will Hunting (1997), L.A. Confidential (1997), Dante's Peak (1997)",0.6
+228,"Good Will Hunting (1997), English Patient, The (1996), Amistad (1997), Air Force One (1997), Rainmaker, The (1997)",0.6
+325,"Wizard of Oz, The (1939), Vertigo (1958), It's a Wonderful Life (1946), M*A*S*H (1970), Amadeus (1984)",0.6
+320,"Seven (Se7en) (1995), Return of the Jedi (1983), Empire Strikes Back, The (1980), Die Hard: With a Vengeance (1995), True Lies (1994)",0.8
+326,"2001: A Space Odyssey (1968), Young Frankenstein (1974), Star Wars (1977), Cool Hand Luke (1967), Star Trek: The Wrath of Khan (1982)",1.0
+327,"Alien (1979), Pulp Fiction (1994), Terminator 2: Judgment Day (1991), Jaws (1975), Psycho (1960)",0.4
+183,"Return of the Jedi (1983), Empire Strikes Back, The (1980), Terminator, The (1984), Braveheart (1995), Star Trek: First Contact (1996)",0.2
+328,"2001: A Space Odyssey (1968), E.T. the Extra-Terrestrial (1982), Apocalypse Now (1979), Indiana Jones and the Last Crusade (1989), GoodFellas (1990)",0.6
+322,"One Flew Over the Cuckoo's Nest (1975), Vertigo (1958), Casablanca (1942), Amadeus (1984), Pulp Fiction (1994)",0.4
+330,"It's a Wonderful Life (1946), Dead Poets Society (1989), Independence Day (ID4) (1996), Wizard of Oz, The (1939), Princess Bride, The (1987)",0.6
+27,"Twelve Monkeys (1995), Rock, The (1996), Return of the Jedi (1983), Fargo (1996), Air Force One (1997)",0.2
+331,"Rear Window (1954), One Flew Over the Cuckoo's Nest (1975), Godfather, The (1972), Princess Bride, The (1987), Amadeus (1984)",0.0
+332,"Fugitive, The (1993), Return of the Jedi (1983), Rock, The (1996), Back to the Future (1985), Empire Strikes Back, The (1980)",1.0
+329,"L.A. Confidential (1997), Fargo (1996), Donnie Brasco (1997), Trainspotting (1996), Boot, Das (1981)",0.6
+86,"Contact (1997), Conspiracy Theory (1997), Titanic (1997), Cop Land (1997), Liar Liar (1997)",0.4
+139,"Dead Man Walking (1995), L.A. Confidential (1997), Full Monty, The (1997), Twelve Monkeys (1995), Leaving Las Vegas (1995)",0.2
+300,"Air Force One (1997), Conspiracy Theory (1997), Titanic (1997), Liar Liar (1997), Game, The (1997)",0.6
+163,"Titanic (1997), Air Force One (1997), Apt Pupil (1998), Full Monty, The (1997), Scream (1996)",0.6
+333,"Star Wars (1977), Shawshank Redemption, The (1994), Apt Pupil (1998), Return of the Jedi (1983), Casablanca (1942)",0.4
+334,"One Flew Over the Cuckoo's Nest (1975), Apocalypse Now (1979), Godfather, The (1972), Graduate, The (1967), Monty Python and the Holy Grail (1974)",0.6
+39,"L.A. Confidential (1997), Apt Pupil (1998), English Patient, The (1996), As Good As It Gets (1997), Edge, The (1997)",0.4
+324,"Full Monty, The (1997), Scream (1996), L.A. Confidential (1997), Time to Kill, A (1996), Return of the Jedi (1983)",0.4
+132,"Lone Star (1996), Big Night (1996), L.A. Confidential (1997), Antonia's Line (1995), Pulp Fiction (1994)",0.6
+336,"Empire Strikes Back, The (1980), Toy Story (1995), Forrest Gump (1994), Fugitive, The (1993), Schindler's List (1993)",0.2
+335,"Titanic (1997), Scream (1996), Murder at 1600 (1997), Liar Liar (1997), L.A. Confidential (1997)",0.6
+169,"Butch Cassidy and the Sundance Kid (1969), Graduate, The (1967), Gone with the Wind (1939), Rear Window (1954), Schindler's List (1993)",0.4
+338,"Wizard of Oz, The (1939), Boot, Das (1981), Princess Bride, The (1987), Treasure of the Sierra Madre, The (1948), Silence of the Lambs, The (1991)",0.0
+339,"Apocalypse Now (1979), Pulp Fiction (1994), Monty Python and the Holy Grail (1974), High Noon (1952), Cool Hand Luke (1967)",1.0
+309,"Contact (1997), Air Force One (1997), Conspiracy Theory (1997), G.I. Jane (1997), L.A. Confidential (1997)",0.6
+342,"Casablanca (1942), Rear Window (1954), Raising Arizona (1987), Vertigo (1958), Godfather, The (1972)",0.4
+340,"Mary Poppins (1964), Forrest Gump (1994), It's a Wonderful Life (1946), Jurassic Park (1993), Indiana Jones and the Last Crusade (1989)",0.0
+317,"Conspiracy Theory (1997), G.I. Jane (1997), Dante's Peak (1997), Kiss the Girls (1997), L.A. Confidential (1997)",0.4
+341,"Air Force One (1997), Conspiracy Theory (1997), Kiss the Girls (1997), Titanic (1997), Contact (1997)",0.0
+343,"Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Indiana Jones and the Last Crusade (1989), Fargo (1996), Princess Bride, The (1987), When Harry Met Sally... (1989)",0.4
+344,"Star Wars (1977), Dead Poets Society (1989), Silence of the Lambs, The (1991), E.T. the Extra-Terrestrial (1982), Back to the Future (1985)",0.8
+345,"Fargo (1996), Godfather, The (1972), Princess Bride, The (1987), It's a Wonderful Life (1946), E.T. the Extra-Terrestrial (1982)",0.4
+346,"Godfather, The (1972), Apollo 13 (1995), Braveheart (1995), Star Trek: The Wrath of Khan (1982), Full Metal Jacket (1987)",0.6
+347,"Fargo (1996), Princess Bride, The (1987), Shawshank Redemption, The (1994), Godfather, The (1972), Star Wars (1977)",0.6
+273,"Full Monty, The (1997), L.A. Confidential (1997), Contact (1997), Titanic (1997), Good Will Hunting (1997)",0.4
+55,"Independence Day (ID4) (1996), Star Wars (1977), Fugitive, The (1993), Die Hard (1988), Blade Runner (1982)",1.0
+349,"Independence Day (ID4) (1996), Scream (1996), Star Trek: First Contact (1996), Mission: Impossible (1996), English Patient, The (1996)",0.2
+348,"Independence Day (ID4) (1996), Twister (1996), Star Trek: First Contact (1996), Scream (1996), Phenomenon (1996)",0.6
+354,"Casablanca (1942), Pulp Fiction (1994), Wizard of Oz, The (1939), Fargo (1996), Boot, Das (1981)",0.6
+351,"English Patient, The (1996), Titanic (1997), Edge, The (1997), L.A. Confidential (1997), Liar Liar (1997)",0.4
+358,"Sense and Sensibility (1995), Cinema Paradiso (1988), My Life as a Dog (Mitt liv som hund) (1985), Like Water For Chocolate (Como agua para chocolate) (1992), Room with a View, A (1986)",0.4
+352,"Die Hard (1988), Return of the Jedi (1983), Braveheart (1995), Star Wars (1977), Shawshank Redemption, The (1994)",0.6
+360,"Pulp Fiction (1994), Shawshank Redemption, The (1994), Apocalypse Now (1979), Boot, Das (1981), Dead Man Walking (1995)",0.6
+363,"Terminator, The (1984), Unforgiven (1992), Seven (Se7en) (1995), Shawshank Redemption, The (1994), Fargo (1996)",0.6
+355,"Air Force One (1997), In & Out (1997), Alien: Resurrection (1997), I Know What You Did Last Summer (1997), Liar Liar (1997)",0.4
+362,"L.A. Confidential (1997), Scream (1996), Contact (1997), Good Will Hunting (1997), As Good As It Gets (1997)",0.6
+357,"Contact (1997), Sabrina (1995), Twelve Monkeys (1995), Phenomenon (1996), Executive Decision (1996)",1.0
+356,"Titanic (1997), Liar Liar (1997), English Patient, The (1996), L.A. Confidential (1997), G.I. Jane (1997)",0.6
+361,"Pulp Fiction (1994), Monty Python and the Holy Grail (1974), Raiders of the Lost Ark (1981), Graduate, The (1967), Big Night (1996)",0.6
+365,"Star Wars (1977), Air Force One (1997), Contact (1997), Sense and Sensibility (1995), In & Out (1997)",0.6
+350,"Rear Window (1954), 2001: A Space Odyssey (1968), Empire Strikes Back, The (1980), Casablanca (1942), African Queen, The (1951)",0.6
+367,"Silence of the Lambs, The (1991), Twelve Monkeys (1995), Natural Born Killers (1994), American Werewolf in London, An (1981), Carrie (1976)",0.8
+368,"Cape Fear (1991), Psycho (1960), Nightmare on Elm Street, A (1984), Omen, The (1976), Bound (1996)",0.2
+371,"Die Hard (1988), Back to the Future (1985), Shawshank Redemption, The (1994), Apollo 13 (1995), Hunt for Red October, The (1990)",0.6
+373,"Terminator, The (1984), When Harry Met Sally... (1989), Return of the Jedi (1983), Casablanca (1942), Braveheart (1995)",0.8
+370,"Vertigo (1958), Fargo (1996), Wizard of Oz, The (1939), Amadeus (1984), Cool Hand Luke (1967)",0.4
+374,"Return of the Jedi (1983), Godfather, The (1972), Apollo 13 (1995), Braveheart (1995), Crimson Tide (1995)",0.8
+372,"Jaws (1975), Candyman (1992), Alien (1979), Star Wars (1977), Bram Stoker's Dracula (1992)",0.6
+337,"Independence Day (ID4) (1996), Toy Story (1995), Star Trek: The Wrath of Khan (1982), Return of the Jedi (1983), Mission: Impossible (1996)",0.4
+378,"Godfather, The (1972), Empire Strikes Back, The (1980), Monty Python and the Holy Grail (1974), Forrest Gump (1994), Unforgiven (1992)",0.6
+366,"Silence of the Lambs, The (1991), Nightmare on Elm Street, A (1984), Psycho (1960), Birds, The (1963), Pulp Fiction (1994)",1.0
+377,"Air Force One (1997), G.I. Jane (1997), English Patient, The (1996), Peacemaker, The (1997), I Know What You Did Last Summer (1997)",0.2
+375,"Fugitive, The (1993), Alien (1979), Silence of the Lambs, The (1991), Star Wars (1977), Usual Suspects, The (1995)",0.2
+359,"Men in Black (1997), Air Force One (1997), Return of the Jedi (1983), Godfather, The (1972), Fargo (1996)",0.2
+379,"Apocalypse Now (1979), Hunt for Red October, The (1990), Graduate, The (1967), Dead Poets Society (1989), One Flew Over the Cuckoo's Nest (1975)",0.8
+380,"Princess Bride, The (1987), Godfather, The (1972), Star Wars (1977), Pulp Fiction (1994), Terminator, The (1984)",0.2
+381,"Graduate, The (1967), Rear Window (1954), Lawrence of Arabia (1962), Clockwork Orange, A (1971), Pulp Fiction (1994)",0.0
+385,"Citizen Kane (1941), Clockwork Orange, A (1971), Rear Window (1954), Apocalypse Now (1979), Chinatown (1974)",0.8
+382,"Shawshank Redemption, The (1994), Brazil (1985), Secrets & Lies (1996), Citizen Kane (1941), Vertigo (1958)",0.2
+387,"One Flew Over the Cuckoo's Nest (1975), Aliens (1986), Blade Runner (1982), Monty Python's Life of Brian (1979), Jaws (1975)",0.6
+364,"Liar Liar (1997), Contact (1997), Full Monty, The (1997), Evita (1996), L.A. Confidential (1997)",0.8
+369,"Return of the Jedi (1983), Titanic (1997), Scream (1996), Empire Strikes Back, The (1980), Princess Bride, The (1987)",0.4
+388,"Scream (1996), G.I. Jane (1997), Contact (1997), Liar Liar (1997), Peacemaker, The (1997)",0.8
+386,"Independence Day (ID4) (1996), Men in Black (1997), Star Wars (1977), Toy Story (1995), Air Force One (1997)",0.4
+389,"Apocalypse Now (1979), Butch Cassidy and the Sundance Kid (1969), Godfather, The (1972), Forrest Gump (1994), North by Northwest (1959)",0.8
+383,"Pulp Fiction (1994), M*A*S*H (1970), Vertigo (1958), Graduate, The (1967), Boot, Das (1981)",0.4
+390,"English Patient, The (1996), Star Wars (1977), Postino, Il (1994), Air Force One (1997), Conspiracy Theory (1997)",0.6
+393,"Apollo 13 (1995), Terminator, The (1984), Shawshank Redemption, The (1994), Fargo (1996), Fugitive, The (1993)",0.8
+392,"Godfather, The (1972), Casablanca (1942), Fargo (1996), Silence of the Lambs, The (1991), Rear Window (1954)",0.4
+376,"Dead Man Walking (1995), Star Wars (1977), Secrets & Lies (1996), Return of the Jedi (1983), Jerry Maguire (1996)",0.4
+394,"Terminator, The (1984), Fugitive, The (1993), Empire Strikes Back, The (1980), Star Trek: The Wrath of Khan (1982), Top Gun (1986)",1.0
+391,"2001: A Space Odyssey (1968), Wizard of Oz, The (1939), Apocalypse Now (1979), Chinatown (1974), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)",0.6
+398,"Vertigo (1958), Indiana Jones and the Last Crusade (1989), Patton (1970), Star Wars (1977), One Flew Over the Cuckoo's Nest (1975)",0.8
+397,"Casablanca (1942), Pulp Fiction (1994), 2001: A Space Odyssey (1968), L.A. Confidential (1997), Silence of the Lambs, The (1991)",0.8
+399,"Fargo (1996), Return of the Jedi (1983), Ransom (1996), Fugitive, The (1993), Seven (Se7en) (1995)",1.0
+396,"Star Trek: First Contact (1996), Twister (1996), Rock, The (1996), Contact (1997), Toy Story (1995)",0.8
+401,"Graduate, The (1967), Apocalypse Now (1979), Shawshank Redemption, The (1994), Sense and Sensibility (1995), Princess Bride, The (1987)",0.8
+402,"Godfather, The (1972), English Patient, The (1996), Birdcage, The (1996), Star Trek: First Contact (1996), Toy Story (1995)",1.0
+384,"Titanic (1997), Air Force One (1997), Good Will Hunting (1997), Apt Pupil (1998), Contact (1997)",0.8
+395,"Star Trek: First Contact (1996), Mr. Holland's Opus (1995), Men in Black (1997), Independence Day (ID4) (1996), Raiders of the Lost Ark (1981)",0.8
+353,"Good Will Hunting (1997), Contact (1997), L.A. Confidential (1997), Devil's Advocate, The (1997), Full Monty, The (1997)",0.4
+403,"Time to Kill, A (1996), Ransom (1996), Return of the Jedi (1983), Birdcage, The (1996), Jerry Maguire (1996)",0.6
+405,"Terminator, The (1984), Unforgiven (1992), Braveheart (1995), Shawshank Redemption, The (1994), Star Wars (1977)",0.8
+400,"Air Force One (1997), Liar Liar (1997), English Patient, The (1996), Edge, The (1997), Conspiracy Theory (1997)",0.8
+406,"Terminator, The (1984), Forrest Gump (1994), Blues Brothers, The (1980), Boot, Das (1981), Rear Window (1954)",0.6
+407,"Terminator, The (1984), Indiana Jones and the Last Crusade (1989), Fargo (1996), Return of the Jedi (1983), Aliens (1986)",1.0
+409,"Casablanca (1942), Third Man, The (1949), Boot, Das (1981), Wizard of Oz, The (1939), Graduate, The (1967)",0.4
+404,"Liar Liar (1997), Conspiracy Theory (1997), Edge, The (1997), G.I. Jane (1997), Good Will Hunting (1997)",0.8
+413,"Star Wars (1977), Full Monty, The (1997), Fargo (1996), Godfather, The (1972), Lone Star (1996)",0.8
+416,"Shawshank Redemption, The (1994), Back to the Future (1985), Braveheart (1995), Silence of the Lambs, The (1991), Time to Kill, A (1996)",1.0
+408,"As Good As It Gets (1997), Cop Land (1997), L.A. Confidential (1997), Edge, The (1997), G.I. Jane (1997)",0.4
+410,"Apt Pupil (1998), Full Monty, The (1997), Air Force One (1997), L.A. Confidential (1997), As Good As It Gets (1997)",0.8
+411,"Back to the Future (1985), Empire Strikes Back, The (1980), Fish Called Wanda, A (1988), Fugitive, The (1993), Princess Bride, The (1987)",0.4
+417,"Fargo (1996), Dead Poets Society (1989), Terminator 2: Judgment Day (1991), Shawshank Redemption, The (1994), Apollo 13 (1995)",0.8
+412,"Pulp Fiction (1994), Silence of the Lambs, The (1991), Brazil (1985), Braveheart (1995), Godfather, The (1972)",0.4
+420,"Secrets & Lies (1996), Full Monty, The (1997), Contact (1997), Fargo (1996), Star Wars (1977)",0.4
+422,"Fargo (1996), Star Wars (1977), Nightmare on Elm Street, A (1984), G.I. Jane (1997), Natural Born Killers (1994)",1.0
+425,"Star Wars (1977), Raiders of the Lost Ark (1981), Terminator 2: Judgment Day (1991), Return of the Jedi (1983), Die Hard (1988)",1.0
+419,"Fargo (1996), Silence of the Lambs, The (1991), Vertigo (1958), Pulp Fiction (1994), English Patient, The (1996)",0.4
+415,"Star Wars (1977), Casablanca (1942), Indiana Jones and the Last Crusade (1989), Fugitive, The (1993), Alien (1979)",0.2
+423,"Good Will Hunting (1997), Air Force One (1997), As Good As It Gets (1997), Full Monty, The (1997), Contact (1997)",1.0
+429,"Godfather, The (1972), Casablanca (1942), Wizard of Oz, The (1939), Alien (1979), Braveheart (1995)",1.0
+428,"Air Force One (1997), Titanic (1997), Conspiracy Theory (1997), Full Monty, The (1997), Edge, The (1997)",0.8
+427,"Conspiracy Theory (1997), Full Monty, The (1997), Air Force One (1997), Murder at 1600 (1997), Scream (1996)",0.6
+418,"Titanic (1997), Apt Pupil (1998), Good Will Hunting (1997), Scream (1996), Fly Away Home (1996)",0.6
+424,"Fly Away Home (1996), Sense and Sensibility (1995), Contact (1997), Saint, The (1997), Conspiracy Theory (1997)",0.4
+432,"Star Wars (1977), Return of the Jedi (1983), Ransom (1996), Independence Day (ID4) (1996), Twister (1996)",1.0
+421,"Usual Suspects, The (1995), Raiders of the Lost Ark (1981), Fugitive, The (1993), Psycho (1960), GoodFellas (1990)",1.0
+435,"Return of the Jedi (1983), Fugitive, The (1993), Seven (Se7en) (1995), Fargo (1996), Indiana Jones and the Last Crusade (1989)",1.0
+433,"Liar Liar (1997), Air Force One (1997), Conspiracy Theory (1997), Good Will Hunting (1997), Peacemaker, The (1997)",0.4
+426,"Vertigo (1958), Mr. Smith Goes to Washington (1939), Silence of the Lambs, The (1991), African Queen, The (1951), Adventures of Robin Hood, The (1938)",0.6
+436,"Godfather, The (1972), One Flew Over the Cuckoo's Nest (1975), Fargo (1996), Terminator, The (1984), Princess Bride, The (1987)",0.2
+430,"Twelve Monkeys (1995), Contact (1997), Sense and Sensibility (1995), Return of the Jedi (1983), Mr. Holland's Opus (1995)",0.6
+434,"Star Trek: First Contact (1996), Rock, The (1996), Broken Arrow (1996), Contact (1997), Mission: Impossible (1996)",0.2
+437,"Psycho (1960), Monty Python and the Holy Grail (1974), Braveheart (1995), Get Shorty (1995), To Kill a Mockingbird (1962)",0.4
+438,"Independence Day (ID4) (1996), Michael (1996), Star Trek: First Contact (1996), Return of the Jedi (1983), Ransom (1996)",0.6
+431,"Peacemaker, The (1997), Conspiracy Theory (1997), English Patient, The (1996), Titanic (1997), Contact (1997)",0.6
+442,"Shawshank Redemption, The (1994), Princess Bride, The (1987), Pulp Fiction (1994), Empire Strikes Back, The (1980), Godfather, The (1972)",0.6
+440,"L.A. Confidential (1997), English Patient, The (1996), As Good As It Gets (1997), Air Force One (1997), Liar Liar (1997)",0.2
+445,"Rock, The (1996), Godfather, The (1972), Star Wars (1977), Time to Kill, A (1996), Heat (1995)",0.0
+447,"Princess Bride, The (1987), Monty Python and the Holy Grail (1974), Blade Runner (1982), Fugitive, The (1993), Pulp Fiction (1994)",0.6
+449,"Fargo (1996), Postino, Il (1994), Godfather, The (1972), L.A. Confidential (1997), Boot, Das (1981)",0.8
+450,"When Harry Met Sally... (1989), Birds, The (1963), Shining, The (1980), Return of the Jedi (1983), Hunt for Red October, The (1990)",1.0
+446,"L.A. Confidential (1997), Contact (1997), Fly Away Home (1996), Liar Liar (1997), In & Out (1997)",0.4
+439,"Full Monty, The (1997), Star Wars (1977), Trainspotting (1996), Scream (1996), Titanic (1997)",0.4
+451,"Edge, The (1997), Air Force One (1997), Liar Liar (1997), L.A. Confidential (1997), Peacemaker, The (1997)",1.0
+452,"Wizard of Oz, The (1939), Apocalypse Now (1979), Pulp Fiction (1994), One Flew Over the Cuckoo's Nest (1975), 2001: A Space Odyssey (1968)",0.4
+454,"Godfather, The (1972), Return of the Jedi (1983), When Harry Met Sally... (1989), Alien (1979), Princess Bride, The (1987)",0.2
+453,"Terminator 2: Judgment Day (1991), Apollo 13 (1995), Shawshank Redemption, The (1994), Return of the Jedi (1983), Ransom (1996)",0.4
+414,"L.A. Confidential (1997), Contact (1997), English Patient, The (1996), Devil's Advocate, The (1997), Full Monty, The (1997)",0.4
+455,"Godfather, The (1972), Fugitive, The (1993), Silence of the Lambs, The (1991), Return of the Jedi (1983), Fish Called Wanda, A (1988)",0.8
+444,"English Patient, The (1996), As Good As It Gets (1997), Air Force One (1997), Apt Pupil (1998), Devil's Own, The (1997)",0.4
+448,"L.A. Confidential (1997), Chasing Amy (1997), Boogie Nights (1997), Titanic (1997), Cop Land (1997)",0.6
+457,"Terminator 2: Judgment Day (1991), Forrest Gump (1994), Terminator, The (1984), Braveheart (1995), Fugitive, The (1993)",1.0
+456,"Unforgiven (1992), Godfather, The (1972), Amadeus (1984), One Flew Over the Cuckoo's Nest (1975), Casablanca (1942)",0.8
+458,"One Flew Over the Cuckoo's Nest (1975), Chinatown (1974), Get Shorty (1995), Wizard of Oz, The (1939), Casablanca (1942)",0.6
+462,"Titanic (1997), Air Force One (1997), Contact (1997), Conspiracy Theory (1997), Rainmaker, The (1997)",0.8
+459,"Independence Day (ID4) (1996), Contact (1997), Star Trek: First Contact (1996), Mission: Impossible (1996), Ransom (1996)",1.0
+460,"Sense and Sensibility (1995), Lone Star (1996), Antonia's Line (1995), Full Monty, The (1997), Godfather, The (1972)",0.8
+461,"Contact (1997), L.A. Confidential (1997), Kolya (1996), Scream (1996), Mrs. Brown (Her Majesty, Mrs. Brown) (1997)",0.6
+467,"Return of the Jedi (1983), Twelve Monkeys (1995), Chasing Amy (1997), Chasing Amy (1997), Face/Off (1997)",1.0
+468,"Amadeus (1984), Fargo (1996), Monty Python and the Holy Grail (1974), Dead Poets Society (1989), Apocalypse Now (1979)",0.6
+466,"Terminator, The (1984), Empire Strikes Back, The (1980), Star Trek: The Wrath of Khan (1982), Alien (1979), True Lies (1994)",0.8
+472,"Terminator 2: Judgment Day (1991), Terminator, The (1984), Princess Bride, The (1987), Toy Story (1995), Forrest Gump (1994)",1.0
+465,"Shawshank Redemption, The (1994), Brazil (1985), Pulp Fiction (1994), Apocalypse Now (1979), Raiders of the Lost Ark (1981)",1.0
+463,"Secrets & Lies (1996), Fargo (1996), Return of the Jedi (1983), Leaving Las Vegas (1995), Star Wars (1977)",0.8
+471,"Lion King, The (1994), Raiders of the Lost Ark (1981), Forrest Gump (1994), Mrs. Doubtfire (1993), Star Wars (1977)",0.6
+474,"Wizard of Oz, The (1939), Forrest Gump (1994), Cool Hand Luke (1967), Citizen Kane (1941), When Harry Met Sally... (1989)",1.0
+469,"Graduate, The (1967), Pulp Fiction (1994), Vertigo (1958), Wizard of Oz, The (1939), Maltese Falcon, The (1941)",0.2
+464,"Air Force One (1997), Conspiracy Theory (1997), Contact (1997), Murder at 1600 (1997), Kiss the Girls (1997)",1.0
+476,"Star Wars (1977), Godfather, The (1972), Raising Arizona (1987), Terminator, The (1984), Empire Strikes Back, The (1980)",0.2
+478,"When Harry Met Sally... (1989), Empire Strikes Back, The (1980), Godfather, The (1972), Fugitive, The (1993), Glory (1989)",0.4
+473,"Fargo (1996), Postino, Il (1994), Full Monty, The (1997), Sense and Sensibility (1995), Godfather, The (1972)",0.6
+470,"Trainspotting (1996), Swingers (1996), Rock, The (1996), Leaving Las Vegas (1995), Godfather, The (1972)",0.6
+480,"Star Wars (1977), Princess Bride, The (1987), Vertigo (1958), Raiders of the Lost Ark (1981), Boot, Das (1981)",0.6
+441,"Rock, The (1996), Toy Story (1995), Star Wars (1977), Ransom (1996), Return of the Jedi (1983)",0.4
+479,"Fugitive, The (1993), Raiders of the Lost Ark (1981), Terminator, The (1984), Graduate, The (1967), 2001: A Space Odyssey (1968)",1.0
+484,"Star Wars (1977), Back to the Future (1985), Top Gun (1986), Princess Bride, The (1987), Men in Black (1997)",1.0
+486,"Star Wars (1977), Contact (1997), Birdcage, The (1996), Primal Fear (1996), Rock, The (1996)",1.0
+487,"Independence Day (ID4) (1996), Monty Python and the Holy Grail (1974), Fugitive, The (1993), Forrest Gump (1994), E.T. the Extra-Terrestrial (1982)",0.8
+482,"Titanic (1997), Full Monty, The (1997), Scream (1996), Air Force One (1997), Evita (1996)",0.8
+481,"Monty Python and the Holy Grail (1974), Raising Arizona (1987), Sting, The (1973), Pulp Fiction (1994), Sleepless in Seattle (1993)",0.4
+492,"Fargo (1996), Godfather, The (1972), Casablanca (1942), Like Water For Chocolate (Como agua para chocolate) (1992), Wizard of Oz, The (1939)",0.6
+493,"Fish Called Wanda, A (1988), Terminator 2: Judgment Day (1991), Shawshank Redemption, The (1994), Apollo 13 (1995), Braveheart (1995)",0.4
+490,"Return of the Jedi (1983), Toy Story (1995), Godfather, The (1972), Scream (1996), Air Force One (1997)",0.6
+489,"Contact (1997), Titanic (1997), L.A. Confidential (1997), Good Will Hunting (1997), Dante's Peak (1997)",1.0
+483,"Star Wars (1977), Star Trek: First Contact (1996), Empire Strikes Back, The (1980), Contact (1997), Monty Python and the Holy Grail (1974)",0.6
+496,"Usual Suspects, The (1995), Monty Python's Life of Brian (1979), Amadeus (1984), Casablanca (1942), When Harry Met Sally... (1989)",0.4
+494,"Toy Story (1995), One Flew Over the Cuckoo's Nest (1975), Godfather, The (1972), Silence of the Lambs, The (1991), Raiders of the Lost Ark (1981)",1.0
+495,"Terminator, The (1984), Forrest Gump (1994), E.T. the Extra-Terrestrial (1982), Terminator 2: Judgment Day (1991), Princess Bride, The (1987)",1.0
+477,"Mr. Holland's Opus (1995), Star Wars (1977), Jerry Maguire (1996), Independence Day (ID4) (1996), Fargo (1996)",0.4
+497,"Apollo 13 (1995), Blues Brothers, The (1980), Princess Bride, The (1987), Amadeus (1984), Jurassic Park (1993)",0.8
+488,"Shawshank Redemption, The (1994), Hunt for Red October, The (1990), E.T. the Extra-Terrestrial (1982), Sound of Music, The (1965), Forrest Gump (1994)",0.6
+498,"Silence of the Lambs, The (1991), Trainspotting (1996), Casablanca (1942), Psycho (1960), Apocalypse Now (1979)",1.0
+499,"One Flew Over the Cuckoo's Nest (1975), 2001: A Space Odyssey (1968), Princess Bride, The (1987), Fargo (1996), Shawshank Redemption, The (1994)",0.6
+491,"Lone Star (1996), Trainspotting (1996), Sense and Sensibility (1995), Fargo (1996), Postino, Il (1994)",0.6
+500,"Monty Python and the Holy Grail (1974), Raising Arizona (1987), Shawshank Redemption, The (1994), Empire Strikes Back, The (1980), Usual Suspects, The (1995)",0.4
+502,"Air Force One (1997), Scream (1996), Devil's Advocate, The (1997), Fly Away Home (1996), Game, The (1997)",0.6
+503,"Casablanca (1942), Like Water For Chocolate (Como agua para chocolate) (1992), North by Northwest (1959), Pulp Fiction (1994), Vertigo (1958)",0.2
+504,"Godfather, The (1972), When Harry Met Sally... (1989), Return of the Jedi (1983), Raiders of the Lost Ark (1981), Forrest Gump (1994)",1.0
+505,"E.T. the Extra-Terrestrial (1982), Monty Python and the Holy Grail (1974), Empire Strikes Back, The (1980), Raiders of the Lost Ark (1981), Terminator, The (1984)",0.8
+506,"Terminator, The (1984), Star Trek: The Wrath of Khan (1982), Godfather, The (1972), Casablanca (1942), Rock, The (1996)",0.4
+443,"Titanic (1997), English Patient, The (1996), Air Force One (1997), Scream (1996), Game, The (1997)",0.6
+507,"Contact (1997), Dante's Peak (1997), Good Will Hunting (1997), Tomorrow Never Dies (1997), I Know What You Did Last Summer (1997)",0.8
+514,"Raiders of the Lost Ark (1981), Shawshank Redemption, The (1994), Godfather, The (1972), Pulp Fiction (1994), Groundhog Day (1993)",0.6
+508,"Indiana Jones and the Last Crusade (1989), Star Wars (1977), Monty Python and the Holy Grail (1974), 2001: A Space Odyssey (1968), Blade Runner (1982)",0.6
+511,"Scream 2 (1997), I Know What You Did Last Summer (1997), Conspiracy Theory (1997), Contact (1997), Dante's Peak (1997)",0.4
+515,"L.A. Confidential (1997), Devil's Advocate, The (1997), Contact (1997), Good Will Hunting (1997), Scream (1996)",0.8
+512,"Star Wars (1977), Raiders of the Lost Ark (1981), Silence of the Lambs, The (1991), Indiana Jones and the Last Crusade (1989), Braveheart (1995)",0.2
+513,"Twister (1996), Star Wars (1977), Toy Story (1995), Rock, The (1996), Air Force One (1997)",0.6
+475,"As Good As It Gets (1997), Good Will Hunting (1997), Fly Away Home (1996), English Patient, The (1996), Cop Land (1997)",0.4
+523,"E.T. the Extra-Terrestrial (1982), Raiders of the Lost Ark (1981), English Patient, The (1996), Dead Poets Society (1989), Much Ado About Nothing (1993)",0.2
+518,"Independence Day (ID4) (1996), Fargo (1996), Time to Kill, A (1996), Twister (1996), Scream (1996)",0.8
+509,"L.A. Confidential (1997), Seven Years in Tibet (1997), Titanic (1997), Cop Land (1997), In & Out (1997)",0.4
+516,"Raiders of the Lost Ark (1981), Return of the Jedi (1983), Toy Story (1995), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Godfather, The (1972)",0.4
+510,"Air Force One (1997), G.I. Jane (1997), Conspiracy Theory (1997), Liar Liar (1997), Fly Away Home (1996)",0.6
+524,"Apocalypse Now (1979), Pulp Fiction (1994), Boot, Das (1981), Star Wars (1977), Mr. Smith Goes to Washington (1939)",0.8
+501,"Star Wars (1977), Time to Kill, A (1996), Godfather, The (1972), Leaving Las Vegas (1995), Return of the Jedi (1983)",0.8
+525,"Rock, The (1996), Star Trek: First Contact (1996), Independence Day (ID4) (1996), Air Force One (1997), Star Wars (1977)",0.4
+521,"Terminator, The (1984), Return of the Jedi (1983), Braveheart (1995), Forrest Gump (1994), Back to the Future (1985)",1.0
+520,"Air Force One (1997), Titanic (1997), L.A. Confidential (1997), Good Will Hunting (1997), Seven Years in Tibet (1997)",0.6
+519,"Titanic (1997), Air Force One (1997), Scream 2 (1997), Conspiracy Theory (1997), Devil's Advocate, The (1997)",0.4
+528,"Star Wars (1977), Toy Story (1995), When Harry Met Sally... (1989), Terminator, The (1984), Princess Bride, The (1987)",0.4
+532,"Godfather, The (1972), Independence Day (ID4) (1996), Star Wars (1977), Godfather: Part II, The (1974), Empire Strikes Back, The (1980)",0.6
+530,"Amadeus (1984), Dead Poets Society (1989), Indiana Jones and the Last Crusade (1989), Monty Python and the Holy Grail (1974), Raiders of the Lost Ark (1981)",0.6
+531,"English Patient, The (1996), Liar Liar (1997), Tomorrow Never Dies (1997), Amistad (1997), Conspiracy Theory (1997)",0.4
+529,"L.A. Confidential (1997), Rosewood (1997), G.I. Jane (1997), Fly Away Home (1996), Kiss the Girls (1997)",0.6
+517,"Independence Day (ID4) (1996), Sense and Sensibility (1995), Mr. Holland's Opus (1995), Men in Black (1997), Twelve Monkeys (1995)",0.2
+527,"Pulp Fiction (1994), Casablanca (1942), Vertigo (1958), Princess Bride, The (1987), Clockwork Orange, A (1971)",0.6
+485,"Titanic (1997), L.A. Confidential (1997), Contact (1997), Apt Pupil (1998), Evita (1996)",0.6
+533,"When Harry Met Sally... (1989), Schindler's List (1993), Alien (1979), Stand by Me (1986), Indiana Jones and the Last Crusade (1989)",0.6
+535,"Apocalypse Now (1979), Cool Hand Luke (1967), When Harry Met Sally... (1989), Vertigo (1958), Butch Cassidy and the Sundance Kid (1969)",0.6
+536,"Braveheart (1995), Star Trek: First Contact (1996), Toy Story (1995), Return of the Jedi (1983), Star Wars (1977)",1.0
+526,"Twelve Monkeys (1995), Fargo (1996), Rock, The (1996), Sleepers (1996), Conspiracy Theory (1997)",0.4
+537,"Casablanca (1942), Godfather, The (1972), Pulp Fiction (1994), Fargo (1996), This Is Spinal Tap (1984)",1.0
+534,"Toy Story (1995), Star Trek: First Contact (1996), Contact (1997), Fargo (1996), Heat (1995)",0.4
+541,"Lion King, The (1994), Toy Story (1995), Star Wars (1977), Mary Poppins (1964), Sound of Music, The (1965)",1.0
+538,"Princess Bride, The (1987), Empire Strikes Back, The (1980), Monty Python and the Holy Grail (1974), Silence of the Lambs, The (1991), Shawshank Redemption, The (1994)",0.8
+542,"Monty Python and the Holy Grail (1974), Raiders of the Lost Ark (1981), Fugitive, The (1993), Apollo 13 (1995), Forrest Gump (1994)",0.6
+545,"Star Wars (1977), Star Trek: First Contact (1996), Independence Day (ID4) (1996), True Lies (1994), Apollo 13 (1995)",1.0
+539,"Fargo (1996), Schindler's List (1993), Graduate, The (1967), Star Wars (1977), Casablanca (1942)",0.6
+547,"Titanic (1997), Apt Pupil (1998), English Patient, The (1996), Good Will Hunting (1997), Air Force One (1997)",0.4
+543,"Star Wars (1977), Wizard of Oz, The (1939), Citizen Kane (1941), Shawshank Redemption, The (1994), Hunt for Red October, The (1990)",0.6
+548,"Godfather, The (1972), Time to Kill, A (1996), Contact (1997), Full Monty, The (1997), Titanic (1997)",0.8
+546,"Silence of the Lambs, The (1991), Cape Fear (1991), Pulp Fiction (1994), Candyman (1992), Alien (1979)",0.6
+522,"One Flew Over the Cuckoo's Nest (1975), Godfather, The (1972), Godfather: Part II, The (1974), Silence of the Lambs, The (1991), Star Wars (1977)",0.0
+551,"Terminator, The (1984), Shawshank Redemption, The (1994), Forrest Gump (1994), Return of the Jedi (1983), Empire Strikes Back, The (1980)",0.6
+544,"Air Force One (1997), Scream (1996), English Patient, The (1996), Conspiracy Theory (1997), G.I. Jane (1997)",0.8
+553,"Vertigo (1958), Wizard of Oz, The (1939), M*A*S*H (1970), African Queen, The (1951), Casablanca (1942)",0.8
+552,"Toy Story (1995), Fargo (1996), Men in Black (1997), Twister (1996), Mission: Impossible (1996)",1.0
+540,"Twelve Monkeys (1995), Mr. Holland's Opus (1995), Time to Kill, A (1996), Scream (1996), Mission: Impossible (1996)",0.6
+554,"Apollo 13 (1995), Return of the Jedi (1983), True Lies (1994), It's a Wonderful Life (1946), When Harry Met Sally... (1989)",0.6
+550,"Star Wars (1977), Air Force One (1997), Independence Day (ID4) (1996), Toy Story (1995), Twister (1996)",0.8
+556,"Rear Window (1954), Godfather: Part II, The (1974), Schindler's List (1993), Citizen Kane (1941), Star Wars (1977)",0.8
+559,"Shawshank Redemption, The (1994), Patton (1970), Indiana Jones and the Last Crusade (1989), 2001: A Space Odyssey (1968), Dead Poets Society (1989)",0.6
+560,"Fargo (1996), Toy Story (1995), Twelve Monkeys (1995), Godfather, The (1972), Full Monty, The (1997)",0.8
+561,"Clockwork Orange, A (1971), Godfather, The (1972), Raiders of the Lost Ark (1981), M*A*S*H (1970), Pulp Fiction (1994)",0.8
+563,"Return of the Jedi (1983), Star Trek: First Contact (1996), Air Force One (1997), Jerry Maguire (1996), Independence Day (ID4) (1996)",0.4
+566,"Shawshank Redemption, The (1994), Empire Strikes Back, The (1980), Star Wars (1977), GoodFellas (1990), Wizard of Oz, The (1939)",0.6
+557,"L.A. Confidential (1997), Air Force One (1997), Full Monty, The (1997), Boogie Nights (1997), English Patient, The (1996)",0.4
+558,"Dead Man Walking (1995), Trainspotting (1996), Big Night (1996), English Patient, The (1996), Cold Comfort Farm (1995)",0.8
+564,"Independence Day (ID4) (1996), Return of the Jedi (1983), Star Wars (1977), Rock, The (1996), Toy Story (1995)",0.8
+565,"Remains of the Day, The (1993), Full Monty, The (1997), English Patient, The (1996), My Life as a Dog (Mitt liv som hund) (1985), Cold Comfort Farm (1995)",0.2
+573,"2001: A Space Odyssey (1968), Godfather, The (1972), M*A*S*H (1970), Wizard of Oz, The (1939), Casablanca (1942)",0.6
+549,"Toy Story (1995), Men in Black (1997), Star Wars (1977), Rock, The (1996), Mr. Holland's Opus (1995)",0.4
+567,"Silence of the Lambs, The (1991), Casablanca (1942), Chinatown (1974), Clockwork Orange, A (1971), Lawrence of Arabia (1962)",0.6
+569,"Fargo (1996), Return of the Jedi (1983), Contact (1997), Ransom (1996), Full Monty, The (1997)",0.4
+562,"2001: A Space Odyssey (1968), Dead Poets Society (1989), Amadeus (1984), Dances with Wolves (1990), Indiana Jones and the Last Crusade (1989)",0.4
+576,"Return of the Jedi (1983), Courage Under Fire (1996), Rock, The (1996), Contact (1997), Time to Kill, A (1996)",0.4
+577,"Empire Strikes Back, The (1980), Dead Poets Society (1989), Return of the Jedi (1983), True Lies (1994), Terminator, The (1984)",0.8
+579,"Sting, The (1973), When Harry Met Sally... (1989), Back to the Future (1985), M*A*S*H (1970), Twelve Monkeys (1995)",1.0
+574,"Good Will Hunting (1997), Titanic (1997), Contact (1997), L.A. Confidential (1997), Devil's Advocate, The (1997)",0.6
+555,"Star Wars (1977), Twelve Monkeys (1995), Fargo (1996), Air Force One (1997), Star Trek: First Contact (1996)",0.6
+572,"Dead Man Walking (1995), Fargo (1996), Sense and Sensibility (1995), Secrets & Lies (1996), Air Force One (1997)",0.6
+575,"Star Wars (1977), Silence of the Lambs, The (1991), Pulp Fiction (1994), Raiders of the Lost Ark (1981), Princess Bride, The (1987)",0.4
+584,"Star Trek: First Contact (1996), Return of the Jedi (1983), Contact (1997), Star Trek VI: The Undiscovered Country (1991), Indiana Jones and the Last Crusade (1989)",0.8
+588,"Star Wars (1977), Princess Bride, The (1987), Beauty and the Beast (1991), Shawshank Redemption, The (1994), Ghost (1990)",0.8
+587,"Conspiracy Theory (1997), Air Force One (1997), Apt Pupil (1998), Good Will Hunting (1997), As Good As It Gets (1997)",0.8
+568,"Vertigo (1958), Third Man, The (1949), Casablanca (1942), Rear Window (1954), Wizard of Oz, The (1939)",0.6
+586,"Terminator, The (1984), Terminator 2: Judgment Day (1991), Independence Day (ID4) (1996), Star Wars (1977), Twelve Monkeys (1995)",0.8
+585,"Unbearable Lightness of Being, The (1988), Much Ado About Nothing (1993), My Left Foot (1989), Boot, Das (1981), My Life as a Dog (Mitt liv som hund) (1985)",0.8
+582,"Fargo (1996), Air Force One (1997), Men in Black (1997), Private Parts (1997), Face/Off (1997)",0.6
+591,"Princess Bride, The (1987), Cool Hand Luke (1967), Butch Cassidy and the Sundance Kid (1969), M*A*S*H (1970), Groundhog Day (1993)",0.8
+581,"Lone Star (1996), Twelve Monkeys (1995), Postino, Il (1994), Boot, Das (1981), Secrets & Lies (1996)",0.6
+592,"Fargo (1996), Shawshank Redemption, The (1994), Fugitive, The (1993), Psycho (1960), Godfather: Part II, The (1974)",1.0
+580,"Contact (1997), Rock, The (1996), Mr. Holland's Opus (1995), Air Force One (1997), Ransom (1996)",0.6
+590,"Fargo (1996), Postino, Il (1994), Leaving Las Vegas (1995), Trainspotting (1996), English Patient, The (1996)",1.0
+593,"Apollo 13 (1995), Silence of the Lambs, The (1991), Sleepless in Seattle (1993), Four Weddings and a Funeral (1994), Return of the Jedi (1983)",0.8
+583,"Silence of the Lambs, The (1991), One Flew Over the Cuckoo's Nest (1975), Amadeus (1984), Godfather, The (1972), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)",0.2
+596,"Titanic (1997), Conspiracy Theory (1997), I Know What You Did Last Summer (1997), Scream (1996), Saint, The (1997)",0.8
+570,"Contact (1997), Ulee's Gold (1997), Full Monty, The (1997), Titanic (1997), Liar Liar (1997)",0.4
+599,"Independence Day (ID4) (1996), Mr. Holland's Opus (1995), Twister (1996), Air Force One (1997), Rock, The (1996)",0.0
+589,"Air Force One (1997), Fly Away Home (1996), Liar Liar (1997), Seven Years in Tibet (1997), Murder at 1600 (1997)",1.0
+594,"Sense and Sensibility (1995), Star Wars (1977), Mr. Holland's Opus (1995), Big Night (1996), Secrets & Lies (1996)",0.4
+597,"Star Wars (1977), Toy Story (1995), Twelve Monkeys (1995), Rock, The (1996), Mr. Holland's Opus (1995)",0.6
+578,"Air Force One (1997), Liar Liar (1997), Scream (1996), Saint, The (1997), Contact (1997)",0.6
+601,"GoodFellas (1990), Apocalypse Now (1979), When Harry Met Sally... (1989), Shawshank Redemption, The (1994), Terminator 2: Judgment Day (1991)",0.2
+602,"Return of the Jedi (1983), Independence Day (ID4) (1996), Men in Black (1997), Toy Story (1995), Mr. Holland's Opus (1995)",0.8
+600,"Empire Strikes Back, The (1980), Star Wars (1977), Crow, The (1994), Fugitive, The (1993), Highlander (1986)",0.8
+605,"Pulp Fiction (1994), Raiders of the Lost Ark (1981), Star Wars (1977), Silence of the Lambs, The (1991), Fargo (1996)",0.6
+603,"Star Wars (1977), Princess Bride, The (1987), Aliens (1986), Terminator 2: Judgment Day (1991), Indiana Jones and the Last Crusade (1989)",0.6
+595,"Twelve Monkeys (1995), Rock, The (1996), Scream (1996), Toy Story (1995), Trainspotting (1996)",0.4
+606,"Terminator 2: Judgment Day (1991), Return of the Jedi (1983), Fargo (1996), One Flew Over the Cuckoo's Nest (1975), Star Wars (1977)",0.8
+608,"Graduate, The (1967), Raiders of the Lost Ark (1981), Silence of the Lambs, The (1991), Princess Bride, The (1987), North by Northwest (1959)",0.8
+607,"Cool Hand Luke (1967), Graduate, The (1967), Bridge on the River Kwai, The (1957), Vertigo (1958), Butch Cassidy and the Sundance Kid (1969)",0.2
+610,"Star Wars (1977), E.T. the Extra-Terrestrial (1982), When Harry Met Sally... (1989), Godfather, The (1972), Shawshank Redemption, The (1994)",0.8
+611,"L.A. Confidential (1997), Good Will Hunting (1997), Boogie Nights (1997), Contact (1997), Cop Land (1997)",0.6
+617,"Star Wars (1977), Godfather, The (1972), Rear Window (1954), Manchurian Candidate, The (1962), Alien (1979)",0.2
+618,"Star Wars (1977), Return of the Jedi (1983), Forrest Gump (1994), Alien (1979), Fugitive, The (1993)",1.0
+614,"Twelve Monkeys (1995), Fargo (1996), Star Wars (1977), Star Trek: First Contact (1996), Time to Kill, A (1996)",0.2
+609,"Full Monty, The (1997), Starship Troopers (1997), L.A. Confidential (1997), Air Force One (1997), Game, The (1997)",0.0
+615,"One Flew Over the Cuckoo's Nest (1975), Boot, Das (1981), Wizard of Oz, The (1939), Pulp Fiction (1994), Back to the Future (1985)",0.2
+616,"Good Will Hunting (1997), Amistad (1997), Rainmaker, The (1997), Jackal, The (1997), Conspiracy Theory (1997)",0.8
+620,"Toy Story (1995), Lion King, The (1994), Raiders of the Lost Ark (1981), Aladdin (1992), Apollo 13 (1995)",1.0
+571,"Star Wars (1977), Return of the Jedi (1983), Rear Window (1954), Sting, The (1973), Godfather, The (1972)",0.4
+619,"Batman (1989), Empire Strikes Back, The (1980), Braveheart (1995), Under Siege (1992), Indiana Jones and the Last Crusade (1989)",0.6
+613,"Sting, The (1973), Silence of the Lambs, The (1991), Contact (1997), One Flew Over the Cuckoo's Nest (1975), Fargo (1996)",0.4
+622,"Return of the Jedi (1983), Independence Day (ID4) (1996), Godfather, The (1972), Terminator, The (1984), Fugitive, The (1993)",0.8
+621,"Terminator 2: Judgment Day (1991), Terminator, The (1984), Crow, The (1994), Return of the Jedi (1983), Shawshank Redemption, The (1994)",0.6
+604,"Nightmare on Elm Street, A (1984), Twelve Monkeys (1995), Fargo (1996), American Werewolf in London, An (1981), Pulp Fiction (1994)",0.4
+624,"Toy Story (1995), Trainspotting (1996), Godfather, The (1972), Contact (1997), L.A. Confidential (1997)",1.0
+612,"Rock, The (1996), Toy Story (1995), Star Wars (1977), Sense and Sensibility (1995), Ransom (1996)",0.6
+627,"Godfather, The (1972), Terminator, The (1984), Godfather: Part II, The (1974), Star Trek: The Wrath of Khan (1982), Blade Runner (1982)",0.8
+623,"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980), Butch Cassidy and the Sundance Kid (1969), It's a Wonderful Life (1946), Godfather, The (1972)",0.4
+628,"Contact (1997), Liar Liar (1997), Scream (1996), Conspiracy Theory (1997), Edge, The (1997)",0.6
+625,"Star Wars (1977), Princess Bride, The (1987), Indiana Jones and the Last Crusade (1989), Fish Called Wanda, A (1988), When Harry Met Sally... (1989)",0.8
+629,"Shawshank Redemption, The (1994), GoodFellas (1990), When Harry Met Sally... (1989), Alien (1979), Star Wars (1977)",0.6
+633,"Braveheart (1995), Terminator, The (1984), Return of the Jedi (1983), Raiders of the Lost Ark (1981), Aladdin (1992)",0.2
+632,"Terminator, The (1984), Shawshank Redemption, The (1994), When Harry Met Sally... (1989), Godfather, The (1972), E.T. the Extra-Terrestrial (1982)",0.6
+631,"Apt Pupil (1998), English Patient, The (1996), Amistad (1997), L.A. Confidential (1997), Conspiracy Theory (1997)",0.4
+634,"Air Force One (1997), Ransom (1996), Courage Under Fire (1996), Trainspotting (1996), Sabrina (1995)",1.0
+639,"Godfather, The (1972), Schindler's List (1993), Star Wars (1977), When Harry Met Sally... (1989), Cool Hand Luke (1967)",0.2
+630,"Liar Liar (1997), Star Trek: First Contact (1996), Fargo (1996), Rock, The (1996), Twister (1996)",1.0
+642,"Aladdin (1992), Sneakers (1992), Empire Strikes Back, The (1980), Sound of Music, The (1965), Braveheart (1995)",0.8
+637,"Toy Story (1995), Birdcage, The (1996), Star Trek: First Contact (1996), Time to Kill, A (1996), Fargo (1996)",0.8
+640,"Star Wars (1977), Raiders of the Lost Ark (1981), Fargo (1996), Reservoir Dogs (1992), Empire Strikes Back, The (1980)",0.2
+626,"L.A. Confidential (1997), Cop Land (1997), Air Force One (1997), As Good As It Gets (1997), Saint, The (1997)",0.4
+643,"Amadeus (1984), Young Frankenstein (1974), Apollo 13 (1995), Fargo (1996), Forrest Gump (1994)",0.8
+598,"Air Force One (1997), Contact (1997), Dante's Peak (1997), L.A. Confidential (1997), Full Monty, The (1997)",0.8
+638,"Terminator, The (1984), Star Trek: First Contact (1996), Batman (1989), Fugitive, The (1993), Terminator 2: Judgment Day (1991)",0.8
+635,"Contact (1997), G.I. Jane (1997), Devil's Own, The (1997), Scream (1996), English Patient, The (1996)",0.0
+644,"Liar Liar (1997), Contact (1997), Independence Day (ID4) (1996), Face/Off (1997), Star Wars (1977)",1.0
+636,"Toy Story (1995), Star Trek: First Contact (1996), Fargo (1996), Twelve Monkeys (1995), Scream (1996)",0.6
+645,"Chinatown (1974), Godfather, The (1972), Monty Python and the Holy Grail (1974), GoodFellas (1990), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)",0.8
+648,"Aliens (1986), Lion King, The (1994), Jurassic Park (1993), Shawshank Redemption, The (1994), Die Hard: With a Vengeance (1995)",0.8
+647,"Star Wars (1977), Empire Strikes Back, The (1980), Forrest Gump (1994), Terminator, The (1984), Dances with Wolves (1990)",0.0
+650,"Alien (1979), Forrest Gump (1994), Terminator, The (1984), Star Wars (1977), Stand by Me (1986)",0.6
+651,"Full Monty, The (1997), Cop Land (1997), Dead Man Walking (1995), Mrs. Brown (Her Majesty, Mrs. Brown) (1997), Ulee's Gold (1997)",0.6
+654,"Empire Strikes Back, The (1980), Return of the Jedi (1983), Fargo (1996), Groundhog Day (1993), Fugitive, The (1993)",0.6
+653,"Godfather, The (1972), Independence Day (ID4) (1996), Aliens (1986), Return of the Jedi (1983), Princess Bride, The (1987)",0.8
+655,"Stand by Me (1986), Apocalypse Now (1979), Fargo (1996), Raiders of the Lost Ark (1981), Unforgiven (1992)",0.8
+649,"Star Wars (1977), Twelve Monkeys (1995), Men in Black (1997), Toy Story (1995), Rock, The (1996)",0.8
+658,"Raiders of the Lost Ark (1981), Fargo (1996), Trainspotting (1996), Silence of the Lambs, The (1991), Princess Bride, The (1987)",0.6
+656,"Full Monty, The (1997), Apt Pupil (1998), Titanic (1997), Apostle, The (1997), English Patient, The (1996)",0.4
+660,"Apollo 13 (1995), E.T. the Extra-Terrestrial (1982), Blues Brothers, The (1980), Star Wars (1977), Toy Story (1995)",0.8
+659,"Casablanca (1942), Vertigo (1958), Godfather, The (1972), One Flew Over the Cuckoo's Nest (1975), Star Wars (1977)",1.0
+646,"Air Force One (1997), Rainmaker, The (1997), L.A. Confidential (1997), Conspiracy Theory (1997), Contact (1997)",0.8
+663,"Jerry Maguire (1996), Donnie Brasco (1997), Twister (1996), Usual Suspects, The (1995), Air Force One (1997)",0.6
+664,"Godfather, The (1972), Star Wars (1977), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Dead Poets Society (1989), 2001: A Space Odyssey (1968)",0.6
+657,"Star Wars (1977), Trainspotting (1996), Fargo (1996), Titanic (1997), Liar Liar (1997)",0.4
+665,"Empire Strikes Back, The (1980), Shawshank Redemption, The (1994), Terminator, The (1984), Raiders of the Lost Ark (1981), Schindler's List (1993)",0.4
+666,"One Flew Over the Cuckoo's Nest (1975), Wizard of Oz, The (1939), Citizen Kane (1941), Forrest Gump (1994), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)",1.0
+661,"Raiders of the Lost Ark (1981), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Silence of the Lambs, The (1991), Aliens (1986), Apocalypse Now (1979)",0.4
+662,"Secrets & Lies (1996), Lone Star (1996), Trainspotting (1996), Leaving Las Vegas (1995), Star Wars (1977)",0.6
+667,"E.T. the Extra-Terrestrial (1982), Shawshank Redemption, The (1994), English Patient, The (1996), Fargo (1996), Godfather, The (1972)",0.0
+641,"Apocalypse Now (1979), Pulp Fiction (1994), Rear Window (1954), Vertigo (1958), Bridge on the River Kwai, The (1957)",0.0
+668,"Titanic (1997), Scream (1996), Apt Pupil (1998), Contact (1997), Devil's Own, The (1997)",0.2
+673,"L.A. Confidential (1997), Apt Pupil (1998), Boogie Nights (1997), Air Force One (1997), Conspiracy Theory (1997)",1.0
+671,"Raiders of the Lost Ark (1981), Indiana Jones and the Last Crusade (1989), Terminator 2: Judgment Day (1991), Batman (1989), Star Trek: The Wrath of Khan (1982)",0.6
+669,"Godfather, The (1972), Shawshank Redemption, The (1994), Silence of the Lambs, The (1991), 2001: A Space Odyssey (1968), Princess Bride, The (1987)",0.4
+676,"Star Wars (1977), Titanic (1997), Conspiracy Theory (1997), Empire Strikes Back, The (1980), Liar Liar (1997)",1.0
+674,"Mr. Holland's Opus (1995), Time to Kill, A (1996), Air Force One (1997), Rock, The (1996), Contact (1997)",0.8
+652,"Air Force One (1997), Conspiracy Theory (1997), Contact (1997), Devil's Own, The (1997), Titanic (1997)",0.6
+677,"Air Force One (1997), Star Wars (1977), Contact (1997), Sleepers (1996), Saint, The (1997)",0.4
+682,"Terminator 2: Judgment Day (1991), Empire Strikes Back, The (1980), Fugitive, The (1993), Back to the Future (1985), Indiana Jones and the Last Crusade (1989)",1.0
+679,"Indiana Jones and the Last Crusade (1989), Pulp Fiction (1994), Contact (1997), When Harry Met Sally... (1989), Schindler's List (1993)",0.4
+684,"Raiders of the Lost Ark (1981), Mr. Holland's Opus (1995), Return of the Jedi (1983), Independence Day (ID4) (1996), Toy Story (1995)",0.8
+685,"English Patient, The (1996), Full Monty, The (1997), Contact (1997), Devil's Advocate, The (1997), Air Force One (1997)",0.2
+683,"Air Force One (1997), Full Monty, The (1997), Devil's Advocate, The (1997), Apt Pupil (1998), Gattaca (1997)",1.0
+691,"12 Angry Men (1957), Fugitive, The (1993), 2001: A Space Odyssey (1968), Casablanca (1942), Godfather, The (1972)",0.4
+672,"Sense and Sensibility (1995), Air Force One (1997), Dead Man Walking (1995), Courage Under Fire (1996), Jerry Maguire (1996)",0.2
+692,"Mr. Holland's Opus (1995), Rock, The (1996), Truth About Cats & Dogs, The (1996), Michael (1996), Independence Day (ID4) (1996)",0.2
+690,"Silence of the Lambs, The (1991), One Flew Over the Cuckoo's Nest (1975), Star Wars (1977), Terminator, The (1984), Casablanca (1942)",0.4
+689,"Rock, The (1996), Toy Story (1995), Contact (1997), Return of the Jedi (1983), Fargo (1996)",0.8
+686,"Godfather, The (1972), Forrest Gump (1994), Raiders of the Lost Ark (1981), Godfather: Part II, The (1974), Psycho (1960)",0.8
+693,"Graduate, The (1967), Forrest Gump (1994), Terminator, The (1984), 2001: A Space Odyssey (1968), Silence of the Lambs, The (1991)",1.0
+688,"Conspiracy Theory (1997), G.I. Jane (1997), L.A. Confidential (1997), Air Force One (1997), Contact (1997)",0.4
+697,"Star Wars (1977), Scream (1996), Fargo (1996), Contact (1997), Return of the Jedi (1983)",0.4
+698,"Graduate, The (1967), Dead Poets Society (1989), Sense and Sensibility (1995), Young Frankenstein (1974), Dances with Wolves (1990)",0.2
+670,"Casablanca (1942), Graduate, The (1967), It's a Wonderful Life (1946), Vertigo (1958), Wizard of Oz, The (1939)",0.4
+694,"Vertigo (1958), Blues Brothers, The (1980), Silence of the Lambs, The (1991), E.T. the Extra-Terrestrial (1982), High Noon (1952)",0.6
+680,"Rock, The (1996), Postino, Il (1994), Twelve Monkeys (1995), Mr. Holland's Opus (1995), Godfather, The (1972)",0.8
+705,"Star Wars (1977), Apollo 13 (1995), Back to the Future (1985), Fugitive, The (1993), Independence Day (ID4) (1996)",0.8
+701,"Titanic (1997), English Patient, The (1996), L.A. Confidential (1997), Rainmaker, The (1997), G.I. Jane (1997)",0.6
+699,"Twelve Monkeys (1995), Star Wars (1977), Rock, The (1996), Trainspotting (1996), Contact (1997)",0.8
+704,"Graduate, The (1967), Philadelphia Story, The (1940), Lawrence of Arabia (1962), Rear Window (1954), Vertigo (1958)",0.4
+707,"Graduate, The (1967), Schindler's List (1993), Raiders of the Lost Ark (1981), Room with a View, A (1986), Godfather, The (1972)",0.4
+700,"Star Wars (1977), Empire Strikes Back, The (1980), Princess Bride, The (1987), Terminator, The (1984), Indiana Jones and the Last Crusade (1989)",0.4
+687,"Titanic (1997), Scream (1996), Contact (1997), Devil's Own, The (1997), Chasing Amy (1997)",0.8
+695,"Full Monty, The (1997), Scream (1996), Titanic (1997), English Patient, The (1996), Contact (1997)",0.4
+675,"Apt Pupil (1998), L.A. Confidential (1997), Wag the Dog (1997), Chasing Amy (1997), Boogie Nights (1997)",0.2
+708,"Twister (1996), Time to Kill, A (1996), Truth About Cats & Dogs, The (1996), Contact (1997), Twelve Monkeys (1995)",0.6
+709,"Back to the Future (1985), GoodFellas (1990), Terminator 2: Judgment Day (1991), Star Wars (1977), Interview with the Vampire (1994)",0.8
+711,"Wizard of Oz, The (1939), Dead Poets Society (1989), Toy Story (1995), Return of the Jedi (1983), Fargo (1996)",0.6
+710,"Shawshank Redemption, The (1994), Fargo (1996), Silence of the Lambs, The (1991), Taxi Driver (1976), Godfather: Part II, The (1974)",0.8
+712,"Return of the Jedi (1983), E.T. the Extra-Terrestrial (1982), Sneakers (1992), Princess Bride, The (1987), Toy Story (1995)",0.6
+715,"Terminator 2: Judgment Day (1991), Seven (Se7en) (1995), Dead Poets Society (1989), Fugitive, The (1993), Empire Strikes Back, The (1980)",1.0
+713,"Good Will Hunting (1997), Apostle, The (1997), Cop Land (1997), Amistad (1997), Boogie Nights (1997)",0.8
+716,"Cool Hand Luke (1967), Pulp Fiction (1994), Star Wars (1977), North by Northwest (1959), E.T. the Extra-Terrestrial (1982)",0.8
+681,"English Patient, The (1996), Air Force One (1997), Titanic (1997), Rainmaker, The (1997), Saint, The (1997)",0.4
+678,"Mr. Holland's Opus (1995), Toy Story (1995), Return of the Jedi (1983), Jerry Maguire (1996), Air Force One (1997)",1.0
+719,"Star Wars (1977), Silence of the Lambs, The (1991), Shawshank Redemption, The (1994), Princess Bride, The (1987), To Kill a Mockingbird (1962)",0.6
+702,"Scream (1996), Starship Troopers (1997), Dante's Peak (1997), Tomorrow Never Dies (1997), Conspiracy Theory (1997)",0.2
+721,"Star Wars (1977), Fargo (1996), Raiders of the Lost Ark (1981), Schindler's List (1993), Contact (1997)",0.8
+714,"Independence Day (ID4) (1996), Toy Story (1995), Star Trek: First Contact (1996), Scream (1996), Air Force One (1997)",0.6
+717,"Independence Day (ID4) (1996), Star Trek: First Contact (1996), Return of the Jedi (1983), Fargo (1996), Rock, The (1996)",0.6
+718,"Independence Day (ID4) (1996), Courage Under Fire (1996), Scream (1996), Rock, The (1996), Ransom (1996)",0.6
+696,"Good Will Hunting (1997), Full Monty, The (1997), Air Force One (1997), Devil's Own, The (1997), Devil's Advocate, The (1997)",0.4
+722,"Star Trek: First Contact (1996), Courage Under Fire (1996), Fargo (1996), Scream (1996), Contact (1997)",0.4
+724,"Air Force One (1997), Titanic (1997), Full Monty, The (1997), Game, The (1997), English Patient, The (1996)",0.8
+727,"Star Wars (1977), Empire Strikes Back, The (1980), Toy Story (1995), Forrest Gump (1994), Princess Bride, The (1987)",1.0
+725,"Conspiracy Theory (1997), Murder at 1600 (1997), Liar Liar (1997), G.I. Jane (1997), L.A. Confidential (1997)",0.6
+706,"Air Force One (1997), Courage Under Fire (1996), Godfather, The (1972), Independence Day (ID4) (1996), Saint, The (1997)",0.2
+720,"Full Monty, The (1997), Titanic (1997), Ulee's Gold (1997), Apostle, The (1997), Air Force One (1997)",0.4
+729,"As Good As It Gets (1997), English Patient, The (1996), Saint, The (1997), Contact (1997), Apt Pupil (1998)",0.2
+726,"Time to Kill, A (1996), Scream (1996), Independence Day (ID4) (1996), Air Force One (1997), Ransom (1996)",0.0
+728,"Independence Day (ID4) (1996), Rock, The (1996), Jerry Maguire (1996), Star Wars (1977), Twelve Monkeys (1995)",0.4
+703,"Independence Day (ID4) (1996), Men in Black (1997), Rock, The (1996), Jerry Maguire (1996), Contact (1997)",1.0
+738,"Star Trek: The Wrath of Khan (1982), Blade Runner (1982), Empire Strikes Back, The (1980), Twelve Monkeys (1995), Forrest Gump (1994)",1.0
+736,"Return of the Jedi (1983), Face/Off (1997), Fargo (1996), Air Force One (1997), Trainspotting (1996)",0.0
+734,"Raiders of the Lost Ark (1981), Schindler's List (1993), Toy Story (1995), Monty Python and the Holy Grail (1974), Jurassic Park (1993)",0.6
+730,"Twelve Monkeys (1995), Rock, The (1996), Men in Black (1997), Toy Story (1995), Scream (1996)",0.8
+743,"Ulee's Gold (1997), Air Force One (1997), Contact (1997), Evita (1996), In & Out (1997)",1.0
+742,"Star Wars (1977), Air Force One (1997), Twelve Monkeys (1995), Scream (1996), Ransom (1996)",0.4
+737,"Godfather, The (1972), Pulp Fiction (1994), Amadeus (1984), Brazil (1985), Silence of the Lambs, The (1991)",0.4
+733,"Fargo (1996), Secrets & Lies (1996), Lone Star (1996), Phenomenon (1996), Mr. Holland's Opus (1995)",0.6
+745,"Fargo (1996), Shawshank Redemption, The (1994), Schindler's List (1993), Amadeus (1984), L.A. Confidential (1997)",0.6
+740,"L.A. Confidential (1997), English Patient, The (1996), Devil's Own, The (1997), Scream (1996), Titanic (1997)",0.6
+735,"Dead Man Walking (1995), Return of the Jedi (1983), Twelve Monkeys (1995), Fargo (1996), Godfather, The (1972)",0.8
+747,"Graduate, The (1967), Pulp Fiction (1994), Apocalypse Now (1979), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Cool Hand Luke (1967)",0.6
+723,"Raiders of the Lost Ark (1981), Monty Python and the Holy Grail (1974), Close Shave, A (1995), Princess Bride, The (1987), Toy Story (1995)",0.6
+739,"Raiders of the Lost Ark (1981), One Flew Over the Cuckoo's Nest (1975), Silence of the Lambs, The (1991), Braveheart (1995), Casablanca (1942)",0.4
+749,"Apocalypse Now (1979), Return of the Jedi (1983), When Harry Met Sally... (1989), Dead Poets Society (1989), Braveheart (1995)",1.0
+748,"Apocalypse Now (1979), Terminator 2: Judgment Day (1991), Amadeus (1984), Dead Poets Society (1989), Die Hard (1988)",0.8
+746,"Terminator, The (1984), Star Wars (1977), Indiana Jones and the Last Crusade (1989), True Lies (1994), Terminator 2: Judgment Day (1991)",0.8
+731,"Graduate, The (1967), Casablanca (1942), Blues Brothers, The (1980), Raiders of the Lost Ark (1981), Butch Cassidy and the Sundance Kid (1969)",0.2
+750,"Liar Liar (1997), Contact (1997), Scream (1996), L.A. Confidential (1997), Fly Away Home (1996)",0.8
+741,"Return of the Jedi (1983), Schindler's List (1993), Godfather, The (1972), E.T. the Extra-Terrestrial (1982), Dead Poets Society (1989)",0.6
+751,"Back to the Future (1985), Raiders of the Lost Ark (1981), Schindler's List (1993), Return of the Jedi (1983), Lion King, The (1994)",0.6
+756,"Aladdin (1992), Raiders of the Lost Ark (1981), Return of the Jedi (1983), Lion King, The (1994), Terminator, The (1984)",0.8
+757,"Jurassic Park (1993), Fugitive, The (1993), Independence Day (ID4) (1996), Empire Strikes Back, The (1980), E.T. the Extra-Terrestrial (1982)",0.8
+752,"Devil's Advocate, The (1997), Titanic (1997), Wag the Dog (1997), Boogie Nights (1997), Seven Years in Tibet (1997)",1.0
+758,"Princess Bride, The (1987), Vertigo (1958), Empire Strikes Back, The (1980), One Flew Over the Cuckoo's Nest (1975), Godfather: Part II, The (1974)",0.6
+732,"Conspiracy Theory (1997), Contact (1997), Air Force One (1997), Evita (1996), In & Out (1997)",0.4
+762,"L.A. Confidential (1997), English Patient, The (1996), Godfather, The (1972), Full Monty, The (1997), Scream (1996)",0.4
+744,"Godfather, The (1972), Star Wars (1977), Schindler's List (1993), Pulp Fiction (1994), Rear Window (1954)",0.6
+754,"Rock, The (1996), Fargo (1996), Return of the Jedi (1983), Toy Story (1995), Star Wars (1977)",0.2
+753,"Wizard of Oz, The (1939), Indiana Jones and the Last Crusade (1989), Silence of the Lambs, The (1991), 2001: A Space Odyssey (1968), Casablanca (1942)",0.4
+763,"Back to the Future (1985), Blade Runner (1982), Raiders of the Lost Ark (1981), Casablanca (1942), Twelve Monkeys (1995)",0.4
+764,"Jurassic Park (1993), Jerry Maguire (1996), Back to the Future (1985), Empire Strikes Back, The (1980), Return of the Jedi (1983)",0.2
+767,"Casablanca (1942), Taxi Driver (1976), Silence of the Lambs, The (1991), Butch Cassidy and the Sundance Kid (1969), Graduate, The (1967)",0.4
+769,"Toy Story (1995), Independence Day (ID4) (1996), Rock, The (1996), Mission: Impossible (1996), Men in Black (1997)",0.4
+755,"Contact (1997), Scream (1996), L.A. Confidential (1997), Dante's Peak (1997), Full Monty, The (1997)",0.8
+771,"Empire Strikes Back, The (1980), Sense and Sensibility (1995), Princess Bride, The (1987), Apollo 13 (1995), Wrong Trousers, The (1993)",1.0
+768,"Mr. Holland's Opus (1995), Rock, The (1996), Twister (1996), Fargo (1996), Godfather, The (1972)",0.6
+773,"Terminator 2: Judgment Day (1991), Twelve Monkeys (1995), Princess Bride, The (1987), Reservoir Dogs (1992), Raising Arizona (1987)",0.2
+765,"Sense and Sensibility (1995), Secrets & Lies (1996), Fargo (1996), Kolya (1996), Leaving Las Vegas (1995)",0.6
+772,"Air Force One (1997), Titanic (1997), Contact (1997), Murder at 1600 (1997), Devil's Advocate, The (1997)",1.0
+766,"Vertigo (1958), Pulp Fiction (1994), Raising Arizona (1987), Braveheart (1995), Mr. Smith Goes to Washington (1939)",0.6
+774,"Apocalypse Now (1979), Raiders of the Lost Ark (1981), Amadeus (1984), Star Wars (1977), Alien (1979)",0.8
+760,"Mr. Holland's Opus (1995), Star Wars (1977), Toy Story (1995), Silence of the Lambs, The (1991), Contact (1997)",0.6
+761,"Scream (1996), Star Trek: First Contact (1996), Air Force One (1997), Toy Story (1995), Ghost and the Darkness, The (1996)",0.6
+777,"Forrest Gump (1994), Princess Bride, The (1987), Godfather, The (1972), Star Wars (1977), Silence of the Lambs, The (1991)",0.0
+759,"Twister (1996), Return of the Jedi (1983), Ransom (1996), Contact (1997), Mr. Holland's Opus (1995)",0.8
+776,"Silence of the Lambs, The (1991), Blues Brothers, The (1980), Vertigo (1958), Alien (1979), Young Frankenstein (1974)",0.4
+780,"Wizard of Oz, The (1939), African Queen, The (1951), Dead Poets Society (1989), Graduate, The (1967), Mary Poppins (1964)",0.4
+779,"Star Trek: First Contact (1996), Mission: Impossible (1996), Liar Liar (1997), Rock, The (1996), Air Force One (1997)",0.8
+778,"Princess Bride, The (1987), Monty Python and the Holy Grail (1974), Star Wars (1977), Terminator 2: Judgment Day (1991), Blues Brothers, The (1980)",0.4
+782,"Contact (1997), G.I. Jane (1997), Scream (1996), Devil's Advocate, The (1997), Rainmaker, The (1997)",1.0
+786,"Raiders of the Lost Ark (1981), E.T. the Extra-Terrestrial (1982), Braveheart (1995), Sleepless in Seattle (1993), Return of the Jedi (1983)",0.8
+784,"Apt Pupil (1998), Good Will Hunting (1997), Amistad (1997), Edge, The (1997), As Good As It Gets (1997)",0.8
+770,"Fargo (1996), Toy Story (1995), Trainspotting (1996), Mission: Impossible (1996), Men in Black (1997)",0.8
+788,"Godfather, The (1972), Star Wars (1977), Alien (1979), Fargo (1996), Return of the Jedi (1983)",0.4
+789,"Star Wars (1977), Rock, The (1996), Face/Off (1997), Twelve Monkeys (1995), Sleepers (1996)",0.4
+790,"Return of the Jedi (1983), Star Wars (1977), Terminator, The (1984), Fargo (1996), Seven (Se7en) (1995)",0.4
+787,"Titanic (1997), Contact (1997), Seven Years in Tibet (1997), Full Monty, The (1997), Fly Away Home (1996)",1.0
+783,"Scream (1996), L.A. Confidential (1997), Titanic (1997), Edge, The (1997), G.I. Jane (1997)",0.4
+785,"Silence of the Lambs, The (1991), Schindler's List (1993), Alien (1979), Terminator, The (1984), Apollo 13 (1995)",0.6
+794,"Full Monty, The (1997), Dead Man Walking (1995), Godfather, The (1972), Lone Star (1996), Leaving Las Vegas (1995)",0.4
+781,"2001: A Space Odyssey (1968), Empire Strikes Back, The (1980), One Flew Over the Cuckoo's Nest (1975), Silence of the Lambs, The (1991), Godfather: Part II, The (1974)",0.6
+796,"Star Wars (1977), Fugitive, The (1993), Blade Runner (1982), Apollo 13 (1995), Rock, The (1996)",1.0
+795,"Star Wars (1977), Indiana Jones and the Last Crusade (1989), Terminator, The (1984), Alien (1979), Willy Wonka and the Chocolate Factory (1971)",0.6
+793,"Fargo (1996), Scream (1996), Trainspotting (1996), Twister (1996), Toy Story (1995)",0.6
+798,"Star Wars (1977), Raiders of the Lost Ark (1981), Braveheart (1995), Mrs. Doubtfire (1993), Top Gun (1986)",0.8
+791,"Contact (1997), Air Force One (1997), English Patient, The (1996), Scream (1996), Evita (1996)",0.8
+802,"Scream (1996), Cape Fear (1991), Carrie (1976), Psycho (1960), Twelve Monkeys (1995)",0.8
+800,"Mr. Holland's Opus (1995), Air Force One (1997), Rock, The (1996), Ransom (1996), Godfather, The (1972)",0.8
+804,"Forrest Gump (1994), Top Gun (1986), Rear Window (1954), Godfather, The (1972), Princess Bride, The (1987)",1.0
+803,"Full Monty, The (1997), L.A. Confidential (1997), Air Force One (1997), Contact (1997), Liar Liar (1997)",0.4
+775,"Titanic (1997), English Patient, The (1996), Air Force One (1997), Apt Pupil (1998), Cop Land (1997)",1.0
+792,"Twelve Monkeys (1995), Star Trek: First Contact (1996), Rock, The (1996), Toy Story (1995), Air Force One (1997)",0.4
+799,"English Patient, The (1996), Vertigo (1958), L.A. Confidential (1997), Liar Liar (1997), Full Monty, The (1997)",0.4
+805,"Unforgiven (1992), Return of the Jedi (1983), Twelve Monkeys (1995), Godfather, The (1972), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)",0.6
+806,"Pulp Fiction (1994), Princess Bride, The (1987), Shawshank Redemption, The (1994), Raiders of the Lost Ark (1981), Alien (1979)",0.4
+807,"Forrest Gump (1994), Star Trek: The Wrath of Khan (1982), Silence of the Lambs, The (1991), Amadeus (1984), Return of the Jedi (1983)",0.6
+797,"Star Wars (1977), Liar Liar (1997), Godfather, The (1972), Independence Day (ID4) (1996), Conspiracy Theory (1997)",0.6
+801,"Contact (1997), Conspiracy Theory (1997), Liar Liar (1997), Game, The (1997), I Know What You Did Last Summer (1997)",0.8
+809,"Contact (1997), Apt Pupil (1998), Air Force One (1997), Devil's Advocate, The (1997), Full Monty, The (1997)",0.8
+815,"Alien (1979), Wizard of Oz, The (1939), Jurassic Park (1993), Blues Brothers, The (1980), Silence of the Lambs, The (1991)",0.8
+817,"Independence Day (ID4) (1996), Courage Under Fire (1996), Star Trek: First Contact (1996), Star Wars (1977), Scream (1996)",0.6
+821,"Star Wars (1977), Raiders of the Lost Ark (1981), Schindler's List (1993), Empire Strikes Back, The (1980), Independence Day (ID4) (1996)",0.6
+818,"L.A. Confidential (1997), As Good As It Gets (1997), Cop Land (1997), Contact (1997), Boogie Nights (1997)",0.6
+814,"American Werewolf in London, An (1981), Omen, The (1976), Natural Born Killers (1994), Birds, The (1963), Pulp Fiction (1994)",1.0
+812,"Air Force One (1997), Scream (1996), Game, The (1997), Contact (1997), Murder at 1600 (1997)",0.6
+823,"Fugitive, The (1993), Seven (Se7en) (1995), When Harry Met Sally... (1989), Apollo 13 (1995), Empire Strikes Back, The (1980)",0.8
+825,"Game, The (1997), Twelve Monkeys (1995), Rock, The (1996), Scream (1996), Primal Fear (1996)",0.6
+827,"L.A. Confidential (1997), Full Monty, The (1997), Apt Pupil (1998), Scream (1996), English Patient, The (1996)",0.8
+829,"Sense and Sensibility (1995), Contact (1997), Godfather, The (1972), English Patient, The (1996), Full Monty, The (1997)",0.6
+811,"Titanic (1997), Liar Liar (1997), Full Monty, The (1997), Conspiracy Theory (1997), Seven Years in Tibet (1997)",0.4
+830,"Raiders of the Lost Ark (1981), Star Trek IV: The Voyage Home (1986), Jurassic Park (1993), Blade Runner (1982), True Lies (1994)",1.0
+826,"Batman (1989), Aliens (1986), Die Hard: With a Vengeance (1995), Top Gun (1986), Star Trek: First Contact (1996)",0.8
+831,"Return of the Jedi (1983), Silence of the Lambs, The (1991), Boogie Nights (1997), Star Trek: First Contact (1996), Long Kiss Goodnight, The (1996)",0.4
+819,"Full Monty, The (1997), Titanic (1997), Contact (1997), English Patient, The (1996), Apt Pupil (1998)",0.4
+828,"Cinema Paradiso (1988), English Patient, The (1996), L.A. Confidential (1997), Diva (1981), Enchanted April (1991)",0.6
+808,"Titanic (1997), Contact (1997), Good Will Hunting (1997), Full Monty, The (1997), Kiss the Girls (1997)",0.4
+835,"One Flew Over the Cuckoo's Nest (1975), Wizard of Oz, The (1939), Raiders of the Lost Ark (1981), 2001: A Space Odyssey (1968), Dead Poets Society (1989)",1.0
+833,"One Flew Over the Cuckoo's Nest (1975), Unforgiven (1992), Rear Window (1954), Casablanca (1942), Amadeus (1984)",0.8
+836,"Schindler's List (1993), Godfather, The (1972), This Is Spinal Tap (1984), One Flew Over the Cuckoo's Nest (1975), Star Wars (1977)",0.4
+816,"Titanic (1997), Conspiracy Theory (1997), Contact (1997), Game, The (1997), Liar Liar (1997)",0.8
+838,"E.T. the Extra-Terrestrial (1982), Usual Suspects, The (1995), Return of the Jedi (1983), Babe (1995), Close Shave, A (1995)",0.8
+839,"Twelve Monkeys (1995), Star Wars (1977), Scream (1996), Godfather, The (1972), Sense and Sensibility (1995)",0.4
+840,"Graduate, The (1967), Cool Hand Luke (1967), Butch Cassidy and the Sundance Kid (1969), Mr. Smith Goes to Washington (1939), African Queen, The (1951)",0.6
+832,"Air Force One (1997), Contact (1997), Liar Liar (1997), Devil's Own, The (1997), Edge, The (1997)",0.6
+810,"Titanic (1997), Contact (1997), Scream (1996), Air Force One (1997), Kiss the Girls (1997)",0.6
+844,"Apollo 13 (1995), Empire Strikes Back, The (1980), Terminator 2: Judgment Day (1991), Back to the Future (1985), Toy Story (1995)",0.2
+843,"Star Wars (1977), Alien (1979), Shawshank Redemption, The (1994), 2001: A Space Odyssey (1968), Empire Strikes Back, The (1980)",0.8
+834,"Star Wars (1977), Scream (1996), Fargo (1996), Titanic (1997), Primal Fear (1996)",0.8
+846,"One Flew Over the Cuckoo's Nest (1975), Vertigo (1958), M*A*S*H (1970), Silence of the Lambs, The (1991), African Queen, The (1951)",0.8
+837,"Air Force One (1997), Independence Day (ID4) (1996), Rock, The (1996), Fargo (1996), Michael Collins (1996)",0.0
+813,"Air Force One (1997), Conspiracy Theory (1997), Titanic (1997), Rainmaker, The (1997), Seven Years in Tibet (1997)",0.6
+842,"Titanic (1997), L.A. Confidential (1997), Boogie Nights (1997), English Patient, The (1996), Air Force One (1997)",0.6
+847,"E.T. the Extra-Terrestrial (1982), Star Wars (1977), Princess Bride, The (1987), Raiders of the Lost Ark (1981), Return of the Jedi (1983)",0.8
+848,"Casablanca (1942), Pulp Fiction (1994), Young Frankenstein (1974), Raiders of the Lost Ark (1981), 2001: A Space Odyssey (1968)",0.6
+822,"Star Wars (1977), Raiders of the Lost Ark (1981), Princess Bride, The (1987), Back to the Future (1985), Return of the Jedi (1983)",0.0
+852,"Godfather, The (1972), Twelve Monkeys (1995), Twister (1996), Time to Kill, A (1996), Star Trek: First Contact (1996)",0.6
+851,"Star Wars (1977), Terminator 2: Judgment Day (1991), Toy Story (1995), Time to Kill, A (1996), Terminator, The (1984)",0.2
+849,"Braveheart (1995), Raiders of the Lost Ark (1981), Independence Day (ID4) (1996), Toy Story (1995), Empire Strikes Back, The (1980)",0.6
+854,"Princess Bride, The (1987), Babe (1995), Raiders of the Lost Ark (1981), Bound (1996), Dead Man Walking (1995)",1.0
+850,"Raiders of the Lost Ark (1981), It's a Wonderful Life (1946), Groundhog Day (1993), Braveheart (1995), E.T. the Extra-Terrestrial (1982)",0.8
+858,"English Patient, The (1996), Air Force One (1997), Full Monty, The (1997), Contact (1997), Titanic (1997)",0.4
+853,"Conspiracy Theory (1997), Air Force One (1997), Liar Liar (1997), Game, The (1997), Rosewood (1997)",0.8
+855,"Jean de Florette (1986), Postino, Il (1994), My Left Foot (1989), English Patient, The (1996), Much Ado About Nothing (1993)",0.4
+824,"English Patient, The (1996), Murder at 1600 (1997), Contact (1997), Air Force One (1997), Conspiracy Theory (1997)",0.2
+845,"English Patient, The (1996), Full Monty, The (1997), Titanic (1997), Apt Pupil (1998), Apostle, The (1997)",0.6
+841,"L.A. Confidential (1997), Cop Land (1997), Conspiracy Theory (1997), Full Monty, The (1997), Liar Liar (1997)",0.2
+859,"Fargo (1996), Toy Story (1995), Scream (1996), Jerry Maguire (1996), Phenomenon (1996)",0.2
+862,"Apocalypse Now (1979), Raiders of the Lost Ark (1981), Indiana Jones and the Last Crusade (1989), Godfather, The (1972), Hunt for Red October, The (1990)",1.0
+856,"Titanic (1997), Good Will Hunting (1997), G.I. Jane (1997), Apt Pupil (1998), Full Monty, The (1997)",0.6
+820,"Contact (1997), L.A. Confidential (1997), Scream (1996), Good Will Hunting (1997), Air Force One (1997)",0.6
+863,"Apt Pupil (1998), Titanic (1997), Scream (1996), Amistad (1997), Jackie Brown (1997)",1.0
+860,"English Patient, The (1996), Apostle, The (1997), Ice Storm, The (1997), Chasing Amy (1997), Contact (1997)",0.6
+857,"Sense and Sensibility (1995), Lone Star (1996), Full Monty, The (1997), Mr. Holland's Opus (1995), Dead Man Walking (1995)",0.2
+864,"Back to the Future (1985), Terminator 2: Judgment Day (1991), Field of Dreams (1989), Indiana Jones and the Last Crusade (1989), Toy Story (1995)",1.0
+865,"Star Wars (1977), Full Monty, The (1997), Scream (1996), Jackie Chan's First Strike (1996), Titanic (1997)",0.2
+868,"Godfather, The (1972), Raiders of the Lost Ark (1981), Shawshank Redemption, The (1994), Full Metal Jacket (1987), GoodFellas (1990)",0.8
+867,"Contact (1997), 2001: A Space Odyssey (1968), Princess Bride, The (1987), Raiders of the Lost Ark (1981), Monty Python and the Holy Grail (1974)",0.8
+861,"Postino, Il (1994), Sense and Sensibility (1995), Much Ado About Nothing (1993), Full Monty, The (1997), Three Colors: Blue (1993)",0.6
+870,"Apocalypse Now (1979), Wizard of Oz, The (1939), Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963), Alien (1979), Fargo (1996)",0.8
+871,"Pulp Fiction (1994), Alien (1979), Empire Strikes Back, The (1980), Contact (1997), Indiana Jones and the Last Crusade (1989)",1.0
+875,"Amadeus (1984), Casablanca (1942), Vertigo (1958), Godfather, The (1972), Princess Bride, The (1987)",0.4
+876,"Shawshank Redemption, The (1994), Star Wars (1977), Godfather: Part II, The (1974), One Flew Over the Cuckoo's Nest (1975), Vertigo (1958)",0.2
+872,"Toy Story (1995), Star Trek: First Contact (1996), Time to Kill, A (1996), Michael (1996), Courage Under Fire (1996)",0.4
+866,"Contact (1997), Apostle, The (1997), Ice Storm, The (1997), English Patient, The (1996), Good Will Hunting (1997)",0.0
+877,"Star Wars (1977), Princess Bride, The (1987), Alien (1979), Schindler's List (1993), Raiders of the Lost Ark (1981)",0.2
+873,"Contact (1997), English Patient, The (1996), Dante's Peak (1997), Scream (1996), Conspiracy Theory (1997)",0.4
+880,"Return of the Jedi (1983), Dead Poets Society (1989), Seven (Se7en) (1995), Godfather, The (1972), Crimson Tide (1995)",0.8
+878,"Casablanca (1942), 2001: A Space Odyssey (1968), One Flew Over the Cuckoo's Nest (1975), Vertigo (1958), Cinema Paradiso (1988)",0.2
+869,"Godfather, The (1972), Birdcage, The (1996), Rock, The (1996), Full Monty, The (1997), Twelve Monkeys (1995)",0.4
+881,"Star Trek: The Wrath of Khan (1982), Terminator, The (1984), One Flew Over the Cuckoo's Nest (1975), Braveheart (1995), 2001: A Space Odyssey (1968)",1.0
+879,"Men in Black (1997), Star Wars (1977), Mission: Impossible (1996), Scream (1996), Godfather, The (1972)",0.4
+883,"North by Northwest (1959), Graduate, The (1967), Fargo (1996), Apocalypse Now (1979), Big Night (1996)",0.6
+882,"Apollo 13 (1995), When Harry Met Sally... (1989), Snow White and the Seven Dwarfs (1937), Independence Day (ID4) (1996), Jurassic Park (1993)",1.0
+884,"Full Monty, The (1997), Cinema Paradiso (1988), Remains of the Day, The (1993), English Patient, The (1996), Three Colors: Blue (1993)",0.4
+886,"Fargo (1996), GoodFellas (1990), Reservoir Dogs (1992), Terminator, The (1984), Indiana Jones and the Last Crusade (1989)",0.8
+885,"Star Wars (1977), E.T. the Extra-Terrestrial (1982), Aladdin (1992), It's a Wonderful Life (1946), True Lies (1994)",0.6
+889,"Unforgiven (1992), One Flew Over the Cuckoo's Nest (1975), Apocalypse Now (1979), Monty Python and the Holy Grail (1974), Terminator, The (1984)",0.8
+874,"Sense and Sensibility (1995), Full Monty, The (1997), Godfather, The (1972), Big Night (1996), Antonia's Line (1995)",0.6
+892,"Godfather, The (1972), Sleepless in Seattle (1993), Sound of Music, The (1965), Mr. Smith Goes to Washington (1939), Braveheart (1995)",0.8
+890,"Raiders of the Lost Ark (1981), Wizard of Oz, The (1939), Dead Poets Society (1989), Vertigo (1958), Singin' in the Rain (1952)",0.6
+893,"Star Wars (1977), Twelve Monkeys (1995), Rock, The (1996), Star Trek: First Contact (1996), Men in Black (1997)",0.4
+887,"Toy Story (1995), Apollo 13 (1995), Raiders of the Lost Ark (1981), Fugitive, The (1993), Terminator 2: Judgment Day (1991)",0.6
+891,"Toy Story (1995), Star Trek: First Contact (1996), Contact (1997), Ransom (1996), Men in Black (1997)",0.2
+894,"Godfather, The (1972), Boogie Nights (1997), Breaking the Waves (1996), Time to Kill, A (1996), Return of the Jedi (1983)",0.4
+896,"Terminator, The (1984), Star Trek: The Wrath of Khan (1982), Unforgiven (1992), When Harry Met Sally... (1989), Monty Python and the Holy Grail (1974)",1.0
+897,"Star Wars (1977), True Lies (1994), It's a Wonderful Life (1946), When Harry Met Sally... (1989), Silence of the Lambs, The (1991)",0.8
+901,"Star Wars (1977), Toy Story (1995), True Lies (1994), Terminator, The (1984), Amadeus (1984)",0.6
+899,"Star Trek: First Contact (1996), E.T. the Extra-Terrestrial (1982), Silence of the Lambs, The (1991), Dead Poets Society (1989), Indiana Jones and the Last Crusade (1989)",0.6
+903,"Godfather, The (1972), Clockwork Orange, A (1971), Pulp Fiction (1994), Princess Bride, The (1987), Hunt for Red October, The (1990)",0.6
+904,"Truth About Cats & Dogs, The (1996), Mr. Holland's Opus (1995), Sense and Sensibility (1995), Star Wars (1977), Birdcage, The (1996)",0.4
+907,"Rock, The (1996), Toy Story (1995), Michael (1996), Mr. Holland's Opus (1995), Twelve Monkeys (1995)",0.6
+905,"Scream (1996), Fargo (1996), Titanic (1997), Star Wars (1977), Return of the Jedi (1983)",0.4
+902,"Star Wars (1977), Toy Story (1995), Braveheart (1995), Return of the Jedi (1983), Fargo (1996)",0.6
+898,"Titanic (1997), English Patient, The (1996), Contact (1997), Edge, The (1997), Scream (1996)",0.6
+895,"Air Force One (1997), Twelve Monkeys (1995), Mr. Holland's Opus (1995), Conspiracy Theory (1997), Phenomenon (1996)",0.2
+906,"Secrets & Lies (1996), Leaving Las Vegas (1995), Lone Star (1996), Twelve Monkeys (1995), Sense and Sensibility (1995)",0.8
+900,"Lone Star (1996), Twelve Monkeys (1995), English Patient, The (1996), Godfather, The (1972), Leaving Las Vegas (1995)",0.2
+908,"Princess Bride, The (1987), Raiders of the Lost Ark (1981), Fargo (1996), Pulp Fiction (1994), Graduate, The (1967)",0.8
+916,"Shawshank Redemption, The (1994), Godfather, The (1972), Twelve Monkeys (1995), Terminator 2: Judgment Day (1991), Return of the Jedi (1983)",0.8
+911,"Graduate, The (1967), One Flew Over the Cuckoo's Nest (1975), Dead Poets Society (1989), Star Wars (1977), Wizard of Oz, The (1939)",0.4
+912,"Casablanca (1942), Godfather, The (1972), Raiders of the Lost Ark (1981), Graduate, The (1967), Dead Poets Society (1989)",0.6
+914,"While You Were Sleeping (1995), Sleepless in Seattle (1993), Jerry Maguire (1996), Return of the Jedi (1983), Star Wars (1977)",0.0
+918,"Casablanca (1942), Sense and Sensibility (1995), Room with a View, A (1986), Madness of King George, The (1994), Big Night (1996)",0.6
+919,"Twelve Monkeys (1995), Full Monty, The (1997), Fargo (1996), L.A. Confidential (1997), Mr. Holland's Opus (1995)",0.8
+921,"Return of the Jedi (1983), E.T. the Extra-Terrestrial (1982), Lion King, The (1994), Star Wars (1977), Independence Day (ID4) (1996)",0.8
+910,"Return of the Jedi (1983), Scream (1996), Independence Day (ID4) (1996), Men in Black (1997), Star Trek: First Contact (1996)",0.6
+913,"Raiders of the Lost Ark (1981), Star Wars (1977), Back to the Future (1985), Twelve Monkeys (1995), Fugitive, The (1993)",1.0
+915,"Full Monty, The (1997), Wag the Dog (1997), Good Will Hunting (1997), Chasing Amy (1997), Rainmaker, The (1997)",0.6
+922,"E.T. the Extra-Terrestrial (1982), Terminator 2: Judgment Day (1991), Toy Story (1995), Terminator, The (1984), Star Wars (1977)",0.6
+923,"Men in Black (1997), Twelve Monkeys (1995), Return of the Jedi (1983), Mission: Impossible (1996), Air Force One (1997)",0.6
+928,"Godfather, The (1972), Shawshank Redemption, The (1994), Star Wars (1977), Schindler's List (1993), Full Monty, The (1997)",0.4
+927,"Forrest Gump (1994), Star Wars (1977), E.T. the Extra-Terrestrial (1982), Star Trek: First Contact (1996), Return of the Jedi (1983)",0.4
+924,"Empire Strikes Back, The (1980), Wizard of Oz, The (1939), Back to the Future (1985), Indiana Jones and the Last Crusade (1989), Braveheart (1995)",0.2
+929,"Casablanca (1942), Silence of the Lambs, The (1991), Wizard of Oz, The (1939), Alien (1979), Raiders of the Lost Ark (1981)",0.6
+931,"Air Force One (1997), Full Monty, The (1997), Star Wars (1977), Contact (1997), Birdcage, The (1996)",0.8
+917,"Time to Kill, A (1996), Air Force One (1997), Mr. Holland's Opus (1995), Godfather, The (1972), Rock, The (1996)",0.2
+932,"Apocalypse Now (1979), Graduate, The (1967), Wizard of Oz, The (1939), One Flew Over the Cuckoo's Nest (1975), Alien (1979)",0.8
+909,"Like Water For Chocolate (Como agua para chocolate) (1992), English Patient, The (1996), My Left Foot (1989), Contact (1997), Piano, The (1993)",0.6
+934,"Graduate, The (1967), One Flew Over the Cuckoo's Nest (1975), Raiders of the Lost Ark (1981), Singin' in the Rain (1952), Fargo (1996)",0.8
+933,"Star Wars (1977), Forrest Gump (1994), Star Trek: The Wrath of Khan (1982), Fargo (1996), Dead Poets Society (1989)",1.0
+935,"Independence Day (ID4) (1996), Time to Kill, A (1996), Mission: Impossible (1996), Star Trek: First Contact (1996), Michael (1996)",0.6
+938,"Twister (1996), Time to Kill, A (1996), Godfather, The (1972), Phenomenon (1996), Star Wars (1977)",0.8
+940,"Shawshank Redemption, The (1994), Amadeus (1984), Usual Suspects, The (1995), Graduate, The (1967), It's a Wonderful Life (1946)",0.4
+888,"Full Monty, The (1997), Postino, Il (1994), Leaving Las Vegas (1995), Shawshank Redemption, The (1994), Sting, The (1973)",0.2
+925,"Contact (1997), Natural Born Killers (1994), Psycho (1960), Omen, The (1976), American Werewolf in London, An (1981)",0.2
+942,"One Flew Over the Cuckoo's Nest (1975), Dances with Wolves (1990), Casablanca (1942), Braveheart (1995), Toy Story (1995)",0.4
+937,"English Patient, The (1996), Postino, Il (1994), Full Monty, The (1997), Godfather, The (1972), Leaving Las Vegas (1995)",0.4
+926,"English Patient, The (1996), Boogie Nights (1997), Scream (1996), Cop Land (1997), Chasing Amy (1997)",0.6
+943,"Shawshank Redemption, The (1994), Godfather, The (1972), Toy Story (1995), Jurassic Park (1993), Dead Poets Society (1989)",0.6
+939,"Air Force One (1997), Mission: Impossible (1996), Toy Story (1995), Eraser (1996), Time to Kill, A (1996)",0.4
+936,"Return of the Jedi (1983), Star Wars (1977), Mr. Holland's Opus (1995), Full Monty, The (1997), Star Trek: First Contact (1996)",0.6
+930,"Mr. Holland's Opus (1995), Air Force One (1997), Toy Story (1995), Ransom (1996), Star Trek: First Contact (1996)",0.4
+920,"English Patient, The (1996), Apt Pupil (1998), Air Force One (1997), Full Monty, The (1997), Jackie Brown (1997)",0.4
+941,"Star Wars (1977), Return of the Jedi (1983), Twister (1996), Courage Under Fire (1996), Liar Liar (1997)",0.4
